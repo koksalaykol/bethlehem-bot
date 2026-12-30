@@ -1,0 +1,46 @@
+name: Haberleri yayinla
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # 2 saatte bir
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bot
+  cancel-in-progress: false
+jobs:
+  post:
+    # AUTO_PUBLISH degiskeni "true" olana kadar hicbir sey calismaz ve yayinlanmaz.
+    if: vars.AUTO_PUBLISH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: |
+          git config user.name "news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Hazirla
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python bot.py prepare
+      - name: Gorseli depoya koy
+        id: push
+        run: |
+          git add -A
+          git diff --cached --quiet || git commit -m "Gonderi hazirla"
+          git push
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Yayinla
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MEDIA_BASE_URL: https://cdn.jsdelivr.net/gh/${{ github.repository }}@${{ steps.push.outputs.sha }}
+        run: python bot.py publish
+      - name: Sonucu kaydet
+        if: always() && steps.push.outcome == 'success'
+        run: |
+          git add state.json
+          git diff --cached --quiet || git commit -m "Yayin sonucu"
+          git push

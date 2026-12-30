@@ -1,0 +1,6 @@
+anthropic>=2.25,<3
+requests
+beautifulsoup4
+pillow
+tzdata
+imageio-ffmpeg
