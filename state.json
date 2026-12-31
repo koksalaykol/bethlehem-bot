@@ -9,7 +9,17 @@
   "https://www.artsquest.org/registration-now-open-for-classes-at-the-new-artsquest-creative-factory-powered-by-ppl/": "2026-12-30T19:17:52.518326-05:00",
   "https://news.lehigh.edu/lehigh-university-offsets-100-of-electricity-use-with-renewable-energy-as-solar-energy-center": "2026-12-30T19:17:52.518326-05:00",
   "https://news.lehigh.edu/holiday-hope-chest-helps-south-bethlehem-family-thrive": "2026-12-30T19:17:52.518326-05:00",
-  "https://news.lehigh.edu/forbes-ranks-lehigh-no-12-in-top-25-colleges-for-getting-a-high-paying-job": "2026-12-30T19:17:52.518326-05:00"
+  "https://news.lehigh.edu/forbes-ranks-lehigh-no-12-in-top-25-colleges-for-getting-a-high-paying-job": "2026-12-30T19:17:52.518326-05:00",
+  "event:AudaTours Bethlehem Audio Tour: Moravian Echoes and Industrial Origins:2026-12": "2026-12-30T20:48:10.335876-05:00",
+  "event:Old Bethlehem Walking Tour:2026-12": "2026-12-30T20:48:10.335876-05:00",
+  "event:Afternoon Tea at the Sayre Mansion:2026-12": "2026-12-30T20:48:10.335876-05:00",
+  "event:Horse-Drawn Christmas Carriage Rides though Historic Downtown Bethlhehem:2026-12": "2026-12-30T20:48:10.335876-05:00",
+  "event:Thrusday Night Happy Hour @FHV:2026-12": "2026-12-30T20:48:10.335876-05:00",
+  "event:Cardio Kickboxing & Core:2026-12": "2026-12-30T20:48:10.335876-05:00",
+  "event:Jewelry Arts: Sterling Silver Ring:2026-12": "2026-12-30T20:48:10.335876-05:00",
+  "event:Celebrate the New Year:2026-12": "2026-12-30T20:48:10.335876-05:00",
+  "event:The Rise & Fall of Bethlehem Steel: Walking Tour:2027-01": "2026-12-30T20:48:10.335876-05:00",
+  "event:Capture the Magic: The Star and Candle Shop Returns to Bethlehem!:2027-01": "2026-12-30T20:48:10.335876-05:00"
  },
  "queue": [
   {
@@ -52,6 +62,23 @@
   },
   {
    "category": "Events",
+   "headline": "Christmas carriage rides downtown run through January 3",
+   "points": [
+    "Rides leave every 20 minutes from 3 to 9 PM",
+    "Departure from Church and Main streets",
+    "Reservations required; wagon rides cost $35 per person"
+   ],
+   "caption": "Horse-drawn Christmas rides through historic downtown Bethlehem continue through January 3, 2027. They leave every 20 minutes between 3 and 9 PM from the corner of Church and Main streets, and reservations are required. A 30-minute wagon ride costs $35 per person, while 20-minute sleigh rides with Santa are $37 per person. Private 20-minute carriages cost $99, with room for two or four people depending on the carriage. Rides go ahead with or without snow.",
+   "photo_ids": [
+    "moravian-church-winter"
+   ],
+   "priority": 5,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/horse-drawn-christmas-carriage-rides-though-historic-downtown-bethlhehem/2026-12-31/",
+   "expires": "2026-12-31T15:00:00-05:00"
+  },
+  {
+   "category": "Events",
    "headline": "90s party band plays Musikfest Café on New Year's Eve",
    "points": [
     "Thursday, December 31, 9 PM; doors and dinner at 8 PM",
@@ -83,6 +110,42 @@
    "source": "ArtsQuest",
    "url": "https://www.artsquest.org/registration-now-open-for-classes-at-the-new-artsquest-creative-factory-powered-by-ppl/",
    "expires": "2027-01-03T19:17:52.518326-05:00"
+  },
+  {
+   "category": "Events",
+   "headline": "Old Bethlehem walking tour set for December 31",
+   "points": [
+    "Thursday, December 31, at 1 PM; about 90 minutes",
+    "Starts at the Visitor Center and 1810 Goundie House",
+    "Tickets cost $20"
+   ],
+   "caption": "A guided walking tour on Thursday, December 31, will explore Bethlehem's early Moravian settlement, now a World Heritage site. It begins at 1 PM at the Historic Bethlehem Visitor Center and 1810 Goundie House and lasts about 90 minutes. Stops include the 1741 First House and Gemeinhaus, the Smithy, the 1762 Waterworks, the Single Brethren's and Single Sisters' houses, and the 1768 Widows' House. The price is $20.",
+   "photo_ids": [
+    "moravian-church-winter"
+   ],
+   "priority": 4,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/old-bethlehem-walking-tour-445/",
+   "expires": "2026-12-31T13:00:00-05:00"
+  },
+  {
+   "category": "Events",
+   "headline": "Bethlehem Steel walking tour runs on New Year's Day",
+   "points": [
+    "Friday, January 1, at 1 PM; price $20",
+    "Starts at ArtsQuest Visitor Center, 711 East First Street",
+    "Also offered Saturdays, Sundays and Mondays at 1 PM"
+   ],
+   "caption": "A walking tour about the rise and fall of Bethlehem Steel is scheduled for New Year's Day, Friday, January 1, at 1 PM. It starts at the ArtsQuest Visitor Center, 711 East First Street, and costs $20. Participants explore the former blast furnaces at SteelStacks and learn about nearly 100 years of company history, from wartime production to steel for the Golden Gate Bridge. The tour is also offered at 1 PM on Saturdays, Sundays and Mondays.",
+   "photo_ids": [
+    "blast-furnaces",
+    "furnace-pipes",
+    "steelstacks"
+   ],
+   "priority": 4,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/the-rise-fall-of-bethlehem-steel-walking-tour-249/",
+   "expires": "2027-01-01T13:00:00-05:00"
   },
   {
    "category": "Events",
@@ -121,6 +184,21 @@
    "source": "Lehigh University",
    "url": "https://news.lehigh.edu/lehigh-university-offsets-100-of-electricity-use-with-renewable-energy-as-solar-energy-center",
    "expires": "2027-01-03T19:17:52.518326-05:00"
+  },
+  {
+   "category": "Events",
+   "headline": "Sayre Mansion serves afternoon tea on December 31",
+   "points": [
+    "Thursday, December 31, from 2 to 4 PM",
+    "Teas, finger sandwiches and desserts",
+    "The Sayre Mansion, 250 Wyandotte St."
+   ],
+   "caption": "The Sayre Mansion will host afternoon tea on Thursday, December 31, from 2 to 4 PM. Guests are seated in the formal parlor and dining room and served freshly brewed teas, finger sandwiches and desserts in a 19th-century style. The mansion is at 250 Wyandotte St. in Bethlehem. Tea is offered there on Thursdays, and private sittings are available on request. The event listing does not give a price, but it does offer reservations.",
+   "photo_ids": [],
+   "priority": 3,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/afternoon-tea-at-the-sayre-mansion-79/",
+   "expires": "2026-12-31T14:00:00-05:00"
   },
   {
    "category": "Education",
@@ -169,6 +247,30 @@
    "time": "2026-12-30T19:17:52.518326-05:00",
    "status": "published",
    "ig_id": "18007069497102727"
+  },
+  {
+   "category": "Community",
+   "headline": "Central Moravian Church to ring in 2027 with trombones",
+   "points": [
+    "Thursday, December 31, at 11:30 PM in the Sanctuary",
+    "Free admission",
+    "The church's New Year's Eve tradition dates to 1747"
+   ],
+   "caption": "Central Moravian Church will welcome 2027 with a free New Year's Eve service on Thursday, December 31, at 11:30 PM in the Sanctuary. The church has marked the new year with prayer and worship since 1747. The service is known for its midnight moment: the Bethlehem Area Moravian Trombone Choir breaks into the pastor's sermon, often in mid-sentence, by playing \"Now Thank We All Our God\" to announce the hour.",
+   "photo_ids": [
+    "moravian-church-winter"
+   ],
+   "priority": 6,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/celebrate-the-new-year/",
+   "expires": "2026-12-31T23:30:00-05:00",
+   "media": "posts/20261230-2048-central-moravian-church-to-ring-in-2027-with-tromb.jpg",
+   "photo_id": "moravian-church-winter",
+   "photo": {
+    "credit": "File photo: Doug Kerr, CC BY-SA 2.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Bethlehem,_Pennsylvania_(8480798498).jpg This graphic is shared under the same license."
+   },
+   "time": "2026-12-30T20:48:10.335876-05:00",
+   "status": "ready"
   }
  ]
 }
