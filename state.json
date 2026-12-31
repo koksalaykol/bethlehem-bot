@@ -43,21 +43,6 @@
  },
  "queue": [
   {
-   "category": "Business",
-   "headline": "Lehigh Valley airport sets November passenger record",
-   "points": [
-    "98,034 passengers in November 2026, up 12.9% from a year earlier",
-    "Air cargo fell 6.9% to about 20.5 million pounds",
-    "TSA PreCheck enrollment sessions run through January 22"
-   ],
-   "caption": "Lehigh Valley International Airport had its busiest November on record, with 98,034 passengers in 2026. That is 12.9% more than the 86,801 counted in November 2025. The airport credits Thanksgiving travel and added airline seats. Air cargo went the other way, falling 6.9% to about 20.5 million pounds. The airport will also host two weeks of TSA PreCheck enrollment and renewal in January, ending January 22. Applicants need a REAL ID compliant document and must pay a non-refundable $76.75 fee.",
-   "photo_ids": [],
-   "priority": 6,
-   "source": "Lehigh Valley International Airport",
-   "url": "https://www.flyabe.com/media-center/airport-news/rush-of-holiday-travelers/",
-   "expires": "2027-01-04T09:15:39.242847-05:00"
-  },
-  {
    "category": "Events",
    "headline": "Steelworkers' Archives walking tour set for December 31",
    "points": [
@@ -547,6 +532,26 @@
    "time": "2026-12-31T10:05:23.723700-05:00",
    "status": "published",
    "ig_id": "18122304602024376"
+  },
+  {
+   "category": "Business",
+   "headline": "Lehigh Valley airport sets November passenger record",
+   "points": [
+    "98,034 passengers in November 2026, up 12.9% from a year earlier",
+    "Air cargo fell 6.9% to about 20.5 million pounds",
+    "TSA PreCheck enrollment sessions run through January 22"
+   ],
+   "caption": "Lehigh Valley International Airport had its busiest November on record, with 98,034 passengers in 2026. That is 12.9% more than the 86,801 counted in November 2025. The airport credits Thanksgiving travel and added airline seats. Air cargo went the other way, falling 6.9% to about 20.5 million pounds. The airport will also host two weeks of TSA PreCheck enrollment and renewal in January, ending January 22. Applicants need a REAL ID compliant document and must pay a non-refundable $76.75 fee.",
+   "photo_ids": [],
+   "priority": 6,
+   "source": "Lehigh Valley International Airport",
+   "url": "https://www.flyabe.com/media-center/airport-news/rush-of-holiday-travelers/",
+   "expires": "2027-01-04T09:15:39.242847-05:00",
+   "media": "posts/20261231-1055-lehigh-valley-airport-sets-november-passenger-reco.jpg",
+   "photo_id": null,
+   "photo": null,
+   "time": "2026-12-31T10:55:37.063447-05:00",
+   "status": "ready"
   }
  ]
 }
