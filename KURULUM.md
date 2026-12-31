@@ -1,6 +1,6 @@
 # Bethlehem City News botu: kurulum
 
-Bot GitHub üzerinde saatte bir çalışır; bilgisayarınızın açık olması gerekmez.
+Bot GitHub üzerinde her 15 dakikada bir denetim yapmaya çalışır (GitHub bir kısmını atlayabilir); bilgisayarınızın açık olması gerekmez.
 `AUTO_PUBLISH` değişkenini `true` yapana kadar hiçbir şey yayınlanmaz.
 
 **Anahtarları ve şifreleri sohbete yazmayın.** Yalnızca aşağıda belirtilen GitHub "Secrets" ekranına girin.

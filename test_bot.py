@@ -96,6 +96,13 @@ class Flow(unittest.TestCase):
                     sent.append(h)
         self.assertEqual(sent, [7, 9, 10, 12, 13, 15, 16, 18, 19, 21])
 
+    def test_minimum_gap_between_posts(self):
+        bot.save({"seen": {}, "queue": [], "posts": [{"time": NOW.isoformat(), "status": "published", "headline": "h"}]})
+        s = self.prepare([make("a", "A")], [draft(0)], now=NOW + timedelta(minutes=30))
+        self.assertEqual((len(s["posts"]), len(s["queue"])), (1, 1))
+        s = self.prepare([], [], now=NOW + timedelta(minutes=46))
+        self.assertEqual((len(s["posts"]), len(s["queue"])), (2, 0))
+
     def test_publish_once(self):
         self.prepare([make("a", "A")], [draft(0)])
         calls = []
@@ -118,7 +125,9 @@ class Flow(unittest.TestCase):
             Path(path).write_bytes(b"x")
         with mock.patch.object(bot.design, "render_video", video):
             for n in range(5):
-                s = self.prepare([make(str(n), str(n))], [draft(0, photo_ids=["city-hall", "payrow-plaza", "civic-center"])])
+                s = self.prepare([make(str(n), str(n), hours=10)],
+                                 [draft(0, photo_ids=["city-hall", "payrow-plaza", "civic-center"])],
+                                 now=NOW + timedelta(hours=n))
                 s["posts"][-1]["status"] = "published"
                 bot.save(s)
                 kinds.append(s["posts"][-1]["media"][-3:])

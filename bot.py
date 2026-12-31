@@ -134,9 +134,10 @@ def prepare(now):
         if p["status"] == "ready":
             p["status"] = "abandoned"
     today = [p for p in state["posts"] if when(p["time"]).date() == now.date() and p["status"] == "published"]
+    waited = not today or now - max(when(p["time"]) for p in today) >= timedelta(minutes=CFG["min_minutes_between_posts"])
     top = state["queue"][0] if state["queue"] else None
     urgent = top and top["priority"] == 100
-    if top and (urgent or len(today) < allowed_by_now(now.hour)):
+    if top and (urgent or waited and len(today) < allowed_by_now(now.hour)):
         slug = re.sub(r"[^a-z0-9]+", "-", design.plain(top["headline"]).lower()).strip("-")[:50]
         name = f"posts/{now:%Y%m%d-%H%M}-{slug}"
         (ROOT / "posts").mkdir(exist_ok=True)
