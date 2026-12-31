@@ -1,22 +1,26 @@
 name: Haberleri yayinla
 on:
   schedule:
-    # GitHub zamanli calismalarin cogunu atlayabiliyor; sik denenir, siklik ve sinir bot.py icinde belirlenir.
+    # Yalnizca yedek: GitHub bunlarin cogunu atliyor. Asil duzen asagidaki "sonraki" isi.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/post.yml]
 permissions:
   contents: write
-concurrency:
-  group: bot
-  cancel-in-progress: false
 jobs:
   post:
     # AUTO_PUBLISH degiskeni "true" olana kadar hicbir sey calismaz ve yayinlanmaz.
     if: vars.AUTO_PUBLISH == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    concurrency:
+      group: bot
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.13", cache: pip }
       - run: pip install -r requirements.txt
@@ -45,3 +49,33 @@ jobs:
           git add state.json
           git diff --cached --quiet || git commit -m "Yayin sonucu"
           git push
+  sonraki:
+    # Her calisma bir sonrakini baslatir. Durdurmak icin AUTO_PUBLISH degiskenini "false" yapin.
+    needs: post
+    if: ${{ !cancelled() && vars.AUTO_PUBLISH == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    # Ayni anda tek bir bekleyen olur; yeni calisma eskisinin beklemesini iptal eder.
+    concurrency:
+      group: bot-sonraki
+      cancel-in-progress: true
+    # Bu ortama "Wait timer" verilirse bekleme makine kullanmadan yapilir.
+    environment: bekleme
+    permissions:
+      actions: write
+    steps:
+      - name: Bekle ve sonrakini baslat
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # Ortamda sure ayarli degilse bile calismalar 50 dakikadan sik baslamaz.
+          started=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at || true)
+          if [ -n "$started" ]; then begin=$(date -d "$started" +%s); else begin=$(date +%s); fi
+          left=$(( begin + 3000 - $(date +%s) ))
+          if [ "$left" -gt 0 ]; then sleep "$left"; fi
+          for i in 1 2 3 4 5; do
+            gh workflow run post.yml --ref main && exit 0
+            sleep 60
+          done
+          exit 1
