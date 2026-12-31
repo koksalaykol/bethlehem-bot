@@ -19,9 +19,38 @@
   "event:Jewelry Arts: Sterling Silver Ring:2026-12": "2026-12-30T20:48:10.335876-05:00",
   "event:Celebrate the New Year:2026-12": "2026-12-30T20:48:10.335876-05:00",
   "event:The Rise & Fall of Bethlehem Steel: Walking Tour:2027-01": "2026-12-30T20:48:10.335876-05:00",
-  "event:Capture the Magic: The Star and Candle Shop Returns to Bethlehem!:2027-01": "2026-12-30T20:48:10.335876-05:00"
+  "event:Capture the Magic: The Star and Candle Shop Returns to Bethlehem!:2027-01": "2026-12-30T20:48:10.335876-05:00",
+  "forecast:2026-12-31": "2026-12-31T02:29:03.899959-05:00",
+  "event:Friday Night Trivia at Colony Meadery:2027-01": "2026-12-31T02:29:03.899959-05:00",
+  "https://lehighsports.com/news/2026/12/30/mens-wrestling-bechtold-wins-heavyweight-title-as-four-mountain-hawks-place-at-midlands": "2026-12-31T02:29:03.899959-05:00",
+  "https://lehighsports.com/news/2026/12/30/womens-wrestling-mountain-hawks-place-third-at-midlands-championships-and-alli-claims-title": "2026-12-31T02:29:03.899959-05:00",
+  "https://lehighsports.com/news/2026/12/30/mens-basketball-lehigh-drops-patriot-league-opener-to-american-78-68": "2026-12-31T02:29:03.899959-05:00",
+  "https://lehighsports.com/news/2026/12/30/womens-basketball-lehigh-opens-patriot-league-play-with-68-38-win-over-american-at-stabler": "2026-12-31T02:29:03.899959-05:00",
+  "https://lehighsports.com/news/2026/12/29/mens-basketball-lehigh-welcomes-american-to-stabler-on-wednesday-in-patriot-league-opener": "2026-12-31T02:29:03.899959-05:00",
+  "https://lehighsports.com/news/2026/12/29/Lehigh-Womens-Wrestling-Set-for-Midlands-Championships-and-Home-Dual-Against-King": "2026-12-31T02:29:03.899959-05:00",
+  "https://lehighsports.com/news/2026/12/29/football-palmer-yoder-named-first-team-all-americans-by-afca": "2026-12-31T02:29:03.899959-05:00",
+  "https://lehighsports.com/news/2026/12/29/womens-basketball-lehigh-set-to-open-patriot-league-play-wednesday-afternoon-against-american-at-stabler-arena": "2026-12-31T02:29:03.899959-05:00"
  },
  "queue": [
+  {
+   "category": "Weather",
+   "headline": "Sunny and 44 on New Year's Eve, then a cold night",
+   "points": [
+    "Thursday, December 31: sunny, high near 44",
+    "Thursday night: mostly clear, low around 22",
+    "Light northwest wind of up to 5 mph during the day"
+   ],
+   "caption": "Bethlehem can expect sunshine on Thursday, December 31, with a high near 44 degrees, according to the National Weather Service. Winds will be light, coming from the northwest at no more than 5 mph. Anyone out late on New Year's Eve should dress for the cold: Thursday night will be mostly clear and nearly calm, with the temperature dropping to around 22 degrees.",
+   "photo_ids": [
+    "hill-to-hill-bridge",
+    "blast-furnaces",
+    "lehigh-river"
+   ],
+   "priority": 50,
+   "source": "National Weather Service",
+   "url": "https://www.weather.gov/phi/",
+   "expires": "2026-12-31T13:00:03.899959-05:00"
+  },
   {
    "category": "Events",
    "headline": "Christkindlmarkt draws a record 200,456 visitors",
@@ -146,6 +175,101 @@
    "source": "City of Bethlehem events calendar",
    "url": "https://www.bethlehempa.org/event/the-rise-fall-of-bethlehem-steel-walking-tour-249/",
    "expires": "2027-01-01T13:00:00-05:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Lehigh first-year Dean Bechtold wins Midlands title",
+   "points": [
+    "Bechtold went 4-0 at 285 pounds and beat the top seed 13-1 in the final",
+    "Logan Rozynski (157) and Brady Collins (174) finished second",
+    "Caden Rogers took third place at 197 pounds"
+   ],
+   "caption": "Lehigh first-year Dean Bechtold won the heavyweight title at the Ken Kraft Midlands Championships, which ended Wednesday, December 30, in Evanston, Illinois. He won all four of his bouts, including a 13-1 decision over top seed Carter Neves of Central Michigan in the final. Bechtold is the ninth Lehigh undergraduate to win a Midlands title and the first since 2023. Teammates Logan Rozynski and Brady Collins were runners-up in their weight classes, and senior Caden Rogers placed third at 197 pounds.",
+   "photo_ids": [
+    "linderman-library",
+    "drown-hall",
+    "taylor-college"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/30/mens-wrestling-bechtold-wins-heavyweight-title-as-four-mountain-hawks-place-at-midlands",
+   "expires": "2027-01-02T02:29:03.899959-05:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Lehigh women wrestlers take third at Midlands",
+   "points": [
+    "Alex Alli won the 160-pound title with a 5-0 record",
+    "Lehigh scored 101.5 points to finish third as a team",
+    "Next home dual: January 2, 4 p.m., Grace Hall, vs. King University"
+   ],
+   "caption": "Lehigh women's wrestling placed third as a team at the Ken Kraft Midlands Championships in Evanston, Illinois, on Wednesday, December 30. Alex Alli won all five of her bouts to take the 160-pound title and also received the tournament's Sportsmanship Award. Teammates Aubre Krazer and Zorina Johnson both reached the 131-pound final, which was not contested. The team is back in Bethlehem on January 2 to face King University of Tennessee at 4 p.m. in Leeman-Turner Arena at Grace Hall.",
+   "photo_ids": [
+    "drown-hall",
+    "taylor-college",
+    "linderman-library"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/30/womens-wrestling-mountain-hawks-place-third-at-midlands-championships-and-alli-claims-title",
+   "expires": "2027-01-02T02:29:03.899959-05:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Lehigh men lose league opener to American, 78-68",
+   "points": [
+    "Lehigh led 33-30 at halftime before American pulled ahead",
+    "Chris Tshibola scored a career-high 21 points for Lehigh",
+    "Next home game: January 2, 2 p.m., vs. Boston University"
+   ],
+   "caption": "Lehigh men's basketball lost its Patriot League opener 78-68 to American University at Stabler Arena on Wednesday, December 30. The Mountain Hawks were ahead by three at halftime, but a long American run in the second half decided the game. Sophomore Chris Tshibola led Lehigh with 21 points, the most of his career, and Hank Alvey added 13 points and eight rebounds. Lehigh is now 6-8 overall. The team hosts Boston University at Stabler Arena on Saturday, January 2, at 2 p.m.",
+   "photo_ids": [
+    "stabler-arena",
+    "taylor-college",
+    "drown-hall"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/30/mens-basketball-lehigh-drops-patriot-league-opener-to-american-78-68",
+   "expires": "2027-01-02T02:29:03.899959-05:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Lehigh women beat American 68-38 in league opener",
+   "points": [
+    "Leia Edwards led all scorers with 20 points",
+    "Lehigh was ahead 37-12 at halftime",
+    "The Mountain Hawks are now 6-6 overall and 1-0 in the league"
+   ],
+   "caption": "Lehigh women's basketball began Patriot League play with a 68-38 home win over American University at Stabler Arena on Wednesday, December 30. The Mountain Hawks built a 25-point lead by halftime and forced 25 turnovers over the course of the game. Sophomore Leia Edwards scored 20 points, while senior Gracyn Lovette had a season-high 12 and first-year Olivia Johnston added 11. Lehigh now has a 6-6 record overall. Its next game is at Boston University on Saturday, January 2, at 2 p.m.",
+   "photo_ids": [
+    "stabler-arena",
+    "linderman-library",
+    "taylor-college"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/30/womens-basketball-lehigh-opens-patriot-league-play-with-68-38-win-over-american-at-stabler",
+   "expires": "2027-01-02T02:29:03.899959-05:00"
+  },
+  {
+   "category": "Sports",
+   "headline": "Two Lehigh football players named All-Americans",
+   "points": [
+    "Luke Yoder and Aidan Palmer made the AFCA first team",
+    "Yoder ran for a school-record 1,910 yards in 2026",
+    "Palmer is the Patriot League's first Offensive Lineman of the Year"
+   ],
+   "caption": "Lehigh running back Luke Yoder and offensive lineman Aidan Palmer have been named first-team All-Americans by the American Football Coaches Association, which announced the honors on Tuesday, December 29. Yoder, a senior, led Division I with 1,910 rushing yards this season and holds Lehigh's career records for rushing yards and rushing touchdowns. Palmer, in his fifth year, played left guard and earns first-team recognition for the first time. Lehigh finished the season 11-3 and won its ninth Lambert Cup.",
+   "photo_ids": [
+    "taylor-college",
+    "linderman-library",
+    "drown-hall"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/29/football-palmer-yoder-named-first-team-all-americans-by-afca",
+   "expires": "2027-01-02T02:29:03.899959-05:00"
   },
   {
    "category": "Events",
