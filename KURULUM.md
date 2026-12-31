@@ -1,6 +1,6 @@
 # Bethlehem City News botu: kurulum
 
-Bot GitHub üzerinde 2 saatte bir çalışır; bilgisayarınızın açık olması gerekmez.
+Bot GitHub üzerinde saatte bir çalışır; bilgisayarınızın açık olması gerekmez.
 `AUTO_PUBLISH` değişkenini `true` yapana kadar hiçbir şey yayınlanmaz.
 
 **Anahtarları ve şifreleri sohbete yazmayın.** Yalnızca aşağıda belirtilen GitHub "Secrets" ekranına girin.
@@ -57,7 +57,7 @@ GitHub → Settings → Secrets and variables → Actions → **Variables** → 
 | Ayar | Anlamı |
 |---|---|
 | `instagram_username` | Yayın yapılacak hesap. Anahtar birden fazla hesaba erişiyorsa zorunlu. |
-| `max_posts_per_day` | Günlük en fazla gönderi (6). Acil hava uyarıları sınıra takılmaz. |
+| `max_posts_per_day` | Günlük en fazla gönderi (15). Acil hava uyarıları sınıra takılmaz. |
 | `posting_hours` | Bethlehem saatiyle yayın aralığı (07-22). Acil hava uyarıları her saat çıkar. |
 | `skip_sensitive` | Ölüm, suç, kaza, suçlama ve siyaset içeren haberleri atlar. |
 | `label_as_ai_generated` | Gönderiye Instagram'ın yapay zekâ etiketini ekler. |
