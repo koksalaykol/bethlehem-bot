@@ -47,23 +47,6 @@
  },
  "queue": [
   {
-   "category": "Community",
-   "headline": "Drive-by food pantry drop-off set for January 3",
-   "points": [
-    "Sunday, January 3, from 9:30 to 11:30 a.m., rain or shine",
-    "Central Moravian Christian Education building lot, off New Street",
-    "Cereal, tea bags, canned fruit and spaghetti sauce are requested"
-   ],
-   "caption": "Volunteers will collect food pantry donations on Sunday, January 3, from 9:30 to 11:30 a.m. in the parking lot of Central Moravian Church's Christian Education building. The driveway is off New Street, next to the Kemerer Museum. Requested items include cereal, individually wrapped tea bags, canned fruit, spaghetti sauce and evaporated milk, and other food is welcome too. The collection goes ahead rain or shine.",
-   "photo_ids": [
-    "moravian-church-winter"
-   ],
-   "priority": 5,
-   "source": "City of Bethlehem events calendar",
-   "url": "https://www.bethlehempa.org/event/drive-by-drop-off-donations-for-food-pantry-13/",
-   "expires": "2027-01-03T08:30:00-05:00"
-  },
-  {
    "category": "Arts",
    "headline": "Sign-up opens for classes at ArtsQuest Creative Factory",
    "points": [
@@ -562,6 +545,30 @@
    "time": "2026-12-31T15:05:34.790422-05:00",
    "status": "published",
    "ig_id": "18110864312002641"
+  },
+  {
+   "category": "Community",
+   "headline": "Drive-by food pantry drop-off set for January 3",
+   "points": [
+    "Sunday, January 3, from 9:30 to 11:30 a.m., rain or shine",
+    "Central Moravian Christian Education building lot, off New Street",
+    "Cereal, tea bags, canned fruit and spaghetti sauce are requested"
+   ],
+   "caption": "Volunteers will collect food pantry donations on Sunday, January 3, from 9:30 to 11:30 a.m. in the parking lot of Central Moravian Church's Christian Education building. The driveway is off New Street, next to the Kemerer Museum. Requested items include cereal, individually wrapped tea bags, canned fruit, spaghetti sauce and evaporated milk, and other food is welcome too. The collection goes ahead rain or shine.",
+   "photo_ids": [
+    "moravian-church-winter"
+   ],
+   "priority": 5,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/drive-by-drop-off-donations-for-food-pantry-13/",
+   "expires": "2027-01-03T08:30:00-05:00",
+   "media": "posts/20261231-1606-drive-by-food-pantry-drop-off-set-for-january-3.jpg",
+   "photo_id": "moravian-church-winter",
+   "photo": {
+    "credit": "File photo: Doug Kerr, CC BY-SA 2.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Bethlehem,_Pennsylvania_(8480798498).jpg This graphic is shared under the same license."
+   },
+   "time": "2026-12-31T16:06:30.104256-05:00",
+   "status": "ready"
   }
  ]
 }
