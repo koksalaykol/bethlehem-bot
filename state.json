@@ -39,26 +39,11 @@
   "https://www.flyabe.com/media-center/airport-news/rush-of-holiday-travelers/": "2026-12-31T09:15:39.242847-05:00",
   "https://delawareandlehigh.org/blog/dirt-on-the-trail-winter-2026/": "2026-12-31T09:15:39.242847-05:00",
   "https://delawareandlehigh.org/blog/oliver-mills-mountain-top-dl-trail-opening/": "2026-12-31T09:15:39.242847-05:00",
-  "event:Warm Up: Standup Open Mic:2027-01": "2026-12-31T09:15:39.242847-05:00"
+  "event:Warm Up: Standup Open Mic:2027-01": "2026-12-31T09:15:39.242847-05:00",
+  "event:Dina Hall:2027-01": "2026-12-31T12:35:28.645034-05:00",
+  "event:2027 Bingo monthly fundraiser for the Society of St. Joseph of Bethlehem:2027-01": "2026-12-31T12:35:28.645034-05:00"
  },
  "queue": [
-  {
-   "category": "Events",
-   "headline": "Christmas carriage rides downtown run through January 3",
-   "points": [
-    "Rides leave every 20 minutes from 3 to 9 PM",
-    "Departure from Church and Main streets",
-    "Reservations required; wagon rides cost $35 per person"
-   ],
-   "caption": "Horse-drawn Christmas rides through historic downtown Bethlehem continue through January 3, 2027. They leave every 20 minutes between 3 and 9 PM from the corner of Church and Main streets, and reservations are required. A 30-minute wagon ride costs $35 per person, while 20-minute sleigh rides with Santa are $37 per person. Private 20-minute carriages cost $99, with room for two or four people depending on the carriage. Rides go ahead with or without snow.",
-   "photo_ids": [
-    "moravian-church-winter"
-   ],
-   "priority": 5,
-   "source": "City of Bethlehem events calendar",
-   "url": "https://www.bethlehempa.org/event/horse-drawn-christmas-carriage-rides-though-historic-downtown-bethlhehem/2026-12-31/",
-   "expires": "2026-12-31T15:00:00-05:00"
-  },
   {
    "category": "Events",
    "headline": "90s party band plays Musikfest Café on New Year's Eve",
@@ -287,6 +272,25 @@
    "expires": "2027-01-02T09:00:00-05:00"
   },
   {
+   "category": "Arts",
+   "headline": "Bethlehem songwriter Dina Hall plays ArtsQuest January 2",
+   "points": [
+    "Saturday, January 2, at 7 p.m.; times may change",
+    "Williams Brew Stage, ArtsQuest Center, 101 Founders Way",
+    "Her Americana mixes folk, rock, blues and alt-country"
+   ],
+   "caption": "Singer-songwriter Dina Hall, who has her roots in Bethlehem, performs on Saturday, January 2, at the ArtsQuest Center. The show is set for 7 p.m. on the Williams Brew Stage, 101 Founders Way, though times may change. Hall's Americana sound draws on folk, rock, blues and alt-country. Over a career spanning decades, she has played listening rooms, theaters and festivals in Pennsylvania, New Jersey and Delaware, and has opened for artists including Joan Osborne, KT Tunstall and Marcia Ball.",
+   "photo_ids": [
+    "steelstacks-night",
+    "steelstacks",
+    "blast-furnaces"
+   ],
+   "priority": 4,
+   "source": "ArtsQuest / SteelStacks",
+   "url": "https://www.artsquest.org/event/dina-hall-2/",
+   "expires": "2027-01-02T19:00:00-05:00"
+  },
+  {
    "category": "Events",
    "headline": "David Bowie tribute comes to Musikfest Café January 2",
    "points": [
@@ -304,6 +308,21 @@
    "source": "ArtsQuest / SteelStacks",
    "url": "https://www.artsquest.org/event/bethlehem-bowie-birthday-bash-with-hazy-cosmic-jive/",
    "expires": "2027-01-02T19:30:00-05:00"
+  },
+  {
+   "category": "Community",
+   "headline": "St. Joseph society bingo moves to new site January 3",
+   "points": [
+    "Sunday, January 3: doors open at 1 p.m., bingo starts at 2 p.m.",
+    "Upper Saucon Social Quarters, 4900 Lanark Road, Center Valley",
+    "$30 at the door only; adults 18 and over"
+   ],
+   "caption": "The Society of St. Joseph of Bethlehem holds its first bingo fundraiser of 2027 on Sunday, January 3, at a new location: Upper Saucon Social Quarters, 4900 Lanark Road, Center Valley. Doors open at 1 p.m. and games begin at 2 p.m. Tickets cost $30, are sold only at the door, and cover 20 regular and five special games. Players must be at least 18. Parking is free, and outside food and drink are not allowed. The next monthly session is February 7.",
+   "photo_ids": [],
+   "priority": 4,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/2027-bingo-monthly-fundraiser-for-the-society-of-st-joseph-of-bethlehem/2027-01-03/",
+   "expires": "2027-01-03T13:00:00-05:00"
   },
   {
    "category": "Education",
@@ -534,6 +553,30 @@
    "time": "2026-12-31T10:55:37.063447-05:00",
    "status": "published",
    "ig_id": "18123219875324696"
+  },
+  {
+   "category": "Events",
+   "headline": "Christmas carriage rides downtown run through January 3",
+   "points": [
+    "Rides leave every 20 minutes from 3 to 9 PM",
+    "Departure from Church and Main streets",
+    "Reservations required; wagon rides cost $35 per person"
+   ],
+   "caption": "Horse-drawn Christmas rides through historic downtown Bethlehem continue through January 3, 2027. They leave every 20 minutes between 3 and 9 PM from the corner of Church and Main streets, and reservations are required. A 30-minute wagon ride costs $35 per person, while 20-minute sleigh rides with Santa are $37 per person. Private 20-minute carriages cost $99, with room for two or four people depending on the carriage. Rides go ahead with or without snow.",
+   "photo_ids": [
+    "moravian-church-winter"
+   ],
+   "priority": 5,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/horse-drawn-christmas-carriage-rides-though-historic-downtown-bethlhehem/2026-12-31/",
+   "expires": "2026-12-31T15:00:00-05:00",
+   "media": "posts/20261231-1235-christmas-carriage-rides-downtown-run-through-janu.mp4",
+   "photo_id": "moravian-church-winter",
+   "photo": {
+    "credit": "File photo: Doug Kerr, CC BY-SA 2.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Bethlehem,_Pennsylvania_(8480798498).jpg This graphic is shared under the same license."
+   },
+   "time": "2026-12-31T12:35:28.645034-05:00",
+   "status": "ready"
   }
  ]
 }
