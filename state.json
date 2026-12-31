@@ -41,28 +41,10 @@
   "https://delawareandlehigh.org/blog/oliver-mills-mountain-top-dl-trail-opening/": "2026-12-31T09:15:39.242847-05:00",
   "event:Warm Up: Standup Open Mic:2027-01": "2026-12-31T09:15:39.242847-05:00",
   "event:Dina Hall:2027-01": "2026-12-31T12:35:28.645034-05:00",
-  "event:2027 Bingo monthly fundraiser for the Society of St. Joseph of Bethlehem:2027-01": "2026-12-31T12:35:28.645034-05:00"
+  "event:2027 Bingo monthly fundraiser for the Society of St. Joseph of Bethlehem:2027-01": "2026-12-31T12:35:28.645034-05:00",
+  "event:Old Bethlehem Walking Tour:2027-01": "2026-12-31T13:25:20.563721-05:00"
  },
  "queue": [
-  {
-   "category": "Events",
-   "headline": "90s party band plays Musikfest Café on New Year's Eve",
-   "points": [
-    "Thursday, December 31, 9 PM; doors and dinner at 8 PM",
-    "Tickets range from $34.25 to $53",
-    "Reserved seats carry a $10 food and drink minimum"
-   ],
-   "caption": "Saved By The 90s will play a New Year's Eve show at the Musikfest Café, 101 Founders Way, on Thursday, December 31. Doors open for dinner at 8 PM and the music starts at 9 PM, with a countdown to midnight. The set covers 90s rock, pop punk, hip hop and boy band hits. Tickets cost $34.25 to $53, and reserved seating has a $10 food and beverage minimum. Times may change.",
-   "photo_ids": [
-    "steelstacks-night",
-    "steelstacks",
-    "blast-furnaces"
-   ],
-   "priority": 5,
-   "source": "ArtsQuest / SteelStacks",
-   "url": "https://www.artsquest.org/event/saved-by-the-90s-americas-ultimate-90s-party-band/",
-   "expires": "2026-12-31T21:00:00-05:00"
-  },
   {
    "category": "Arts",
    "headline": "Irish Twelfth Night show at the Ice House January 2",
@@ -109,23 +91,6 @@
    "source": "ArtsQuest",
    "url": "https://www.artsquest.org/registration-now-open-for-classes-at-the-new-artsquest-creative-factory-powered-by-ppl/",
    "expires": "2027-01-03T19:17:52.518326-05:00"
-  },
-  {
-   "category": "Events",
-   "headline": "Old Bethlehem walking tour set for December 31",
-   "points": [
-    "Thursday, December 31, at 1 PM; about 90 minutes",
-    "Starts at the Visitor Center and 1810 Goundie House",
-    "Tickets cost $20"
-   ],
-   "caption": "A guided walking tour on Thursday, December 31, will explore Bethlehem's early Moravian settlement, now a World Heritage site. It begins at 1 PM at the Historic Bethlehem Visitor Center and 1810 Goundie House and lasts about 90 minutes. Stops include the 1741 First House and Gemeinhaus, the Smithy, the 1762 Waterworks, the Single Brethren's and Single Sisters' houses, and the 1768 Widows' House. The price is $20.",
-   "photo_ids": [
-    "moravian-church-winter"
-   ],
-   "priority": 4,
-   "source": "City of Bethlehem events calendar",
-   "url": "https://www.bethlehempa.org/event/old-bethlehem-walking-tour-445/",
-   "expires": "2026-12-31T13:00:00-05:00"
   },
   {
    "category": "Events",
@@ -578,6 +543,32 @@
    "time": "2026-12-31T12:35:28.645034-05:00",
    "status": "published",
    "ig_id": "18367523257222686"
+  },
+  {
+   "category": "Events",
+   "headline": "90s party band plays Musikfest Café on New Year's Eve",
+   "points": [
+    "Thursday, December 31, 9 PM; doors and dinner at 8 PM",
+    "Tickets range from $34.25 to $53",
+    "Reserved seats carry a $10 food and drink minimum"
+   ],
+   "caption": "Saved By The 90s will play a New Year's Eve show at the Musikfest Café, 101 Founders Way, on Thursday, December 31. Doors open for dinner at 8 PM and the music starts at 9 PM, with a countdown to midnight. The set covers 90s rock, pop punk, hip hop and boy band hits. Tickets cost $34.25 to $53, and reserved seating has a $10 food and beverage minimum. Times may change.",
+   "photo_ids": [
+    "steelstacks-night",
+    "steelstacks",
+    "blast-furnaces"
+   ],
+   "priority": 5,
+   "source": "ArtsQuest / SteelStacks",
+   "url": "https://www.artsquest.org/event/saved-by-the-90s-americas-ultimate-90s-party-band/",
+   "expires": "2026-12-31T21:00:00-05:00",
+   "media": "posts/20261231-1325-90s-party-band-plays-musikfest-cafe-on-new-year-s-.jpg",
+   "photo_id": "blast-furnaces",
+   "photo": {
+    "credit": "File photo: BrettLewis88, CC BY-SA 4.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Bethlehem_Steel_Blast_Furnaces.jpg This graphic is shared under the same license."
+   },
+   "time": "2026-12-31T13:25:20.563721-05:00",
+   "status": "ready"
   }
  ]
 }
