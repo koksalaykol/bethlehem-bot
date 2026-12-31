@@ -43,25 +43,6 @@
  },
  "queue": [
   {
-   "category": "Events",
-   "headline": "Christkindlmarkt draws a record 200,456 visitors",
-   "points": [
-    "Total attendance rose 38% from 2025",
-    "Busiest Saturday ever brought in 18,741 people",
-    "Nearly 200 vendors took part, 33 of them new"
-   ],
-   "caption": "Christkindlmarkt closed its 34th season with record attendance, as 200,456 people visited between November 13 and December 20, 2026, ArtsQuest reports. That is 38% more than in 2025. The fifth Saturday was the busiest in the market's history, with 18,741 visitors, beating the 2023 record of 13,861. Free Friday hours accounted for 33,066 visits. Organizers said warmer weather helped turnout. A snowflake donation campaign also raised $27,576 for ArtsQuest's arts and education programs.",
-   "photo_ids": [
-    "steelstacks-night",
-    "steelstacks",
-    "blast-furnaces"
-   ],
-   "priority": 6,
-   "source": "ArtsQuest",
-   "url": "https://www.artsquest.org/the-34th-annual-christkindlmarkt-pres-by-univest-financial-celebrates-record-breaking-attendance/",
-   "expires": "2027-01-03T19:17:52.518326-05:00"
-  },
-  {
    "category": "Business",
    "headline": "Lehigh Valley airport sets November passenger record",
    "points": [
@@ -539,6 +520,32 @@
    "time": "2026-12-31T09:15:39.242847-05:00",
    "status": "published",
    "ig_id": "18159984694557418"
+  },
+  {
+   "category": "Events",
+   "headline": "Christkindlmarkt draws a record 200,456 visitors",
+   "points": [
+    "Total attendance rose 38% from 2025",
+    "Busiest Saturday ever brought in 18,741 people",
+    "Nearly 200 vendors took part, 33 of them new"
+   ],
+   "caption": "Christkindlmarkt closed its 34th season with record attendance, as 200,456 people visited between November 13 and December 20, 2026, ArtsQuest reports. That is 38% more than in 2025. The fifth Saturday was the busiest in the market's history, with 18,741 visitors, beating the 2023 record of 13,861. Free Friday hours accounted for 33,066 visits. Organizers said warmer weather helped turnout. A snowflake donation campaign also raised $27,576 for ArtsQuest's arts and education programs.",
+   "photo_ids": [
+    "steelstacks-night",
+    "steelstacks",
+    "blast-furnaces"
+   ],
+   "priority": 6,
+   "source": "ArtsQuest",
+   "url": "https://www.artsquest.org/the-34th-annual-christkindlmarkt-pres-by-univest-financial-celebrates-record-breaking-attendance/",
+   "expires": "2027-01-03T19:17:52.518326-05:00",
+   "media": "posts/20261231-1005-christkindlmarkt-draws-a-record-200-456-visitors.jpg",
+   "photo_id": "steelstacks-night",
+   "photo": {
+    "credit": "File photo: Jack, CC BY-SA 2.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Steel_Stacks,_Bethlehem_Pa._(6530770725).jpg This graphic is shared under the same license."
+   },
+   "time": "2026-12-31T10:05:23.723700-05:00",
+   "status": "ready"
   }
  ]
 }
