@@ -29,28 +29,19 @@
   "https://lehighsports.com/news/2026/12/29/mens-basketball-lehigh-welcomes-american-to-stabler-on-wednesday-in-patriot-league-opener": "2026-12-31T02:29:03.899959-05:00",
   "https://lehighsports.com/news/2026/12/29/Lehigh-Womens-Wrestling-Set-for-Midlands-Championships-and-Home-Dual-Against-King": "2026-12-31T02:29:03.899959-05:00",
   "https://lehighsports.com/news/2026/12/29/football-palmer-yoder-named-first-team-all-americans-by-afca": "2026-12-31T02:29:03.899959-05:00",
-  "https://lehighsports.com/news/2026/12/29/womens-basketball-lehigh-set-to-open-patriot-league-play-wednesday-afternoon-against-american-at-stabler-arena": "2026-12-31T02:29:03.899959-05:00"
+  "https://lehighsports.com/news/2026/12/29/womens-basketball-lehigh-set-to-open-patriot-league-play-wednesday-afternoon-against-american-at-stabler-arena": "2026-12-31T02:29:03.899959-05:00",
+  "event:Bethlehem Rose Garden Farmers Market:2027-01": "2026-12-31T09:15:39.242847-05:00",
+  "event:Twelfth Night in Ireland: a Musical Christmas Spectacle:2027-01": "2026-12-31T09:15:39.242847-05:00",
+  "event:Drive-By Drop-Off Donations for Food Pantry:2027-01": "2026-12-31T09:15:39.242847-05:00",
+  "event:First Sunday Open Mike Night:2027-01": "2026-12-31T09:15:39.242847-05:00",
+  "https://news.lehigh.edu/fallwinter-2026-lehigh-alumni-bulletin-discover-how-the-lehigh-community-is-shaping-the-future": "2026-12-31T09:15:39.242847-05:00",
+  "https://www.bapl.org/our-favorite-books-we-read-this-year/": "2026-12-31T09:15:39.242847-05:00",
+  "https://www.flyabe.com/media-center/airport-news/rush-of-holiday-travelers/": "2026-12-31T09:15:39.242847-05:00",
+  "https://delawareandlehigh.org/blog/dirt-on-the-trail-winter-2026/": "2026-12-31T09:15:39.242847-05:00",
+  "https://delawareandlehigh.org/blog/oliver-mills-mountain-top-dl-trail-opening/": "2026-12-31T09:15:39.242847-05:00",
+  "event:Warm Up: Standup Open Mic:2027-01": "2026-12-31T09:15:39.242847-05:00"
  },
  "queue": [
-  {
-   "category": "Weather",
-   "headline": "Sunny and 44 on New Year's Eve, then a cold night",
-   "points": [
-    "Thursday, December 31: sunny, high near 44",
-    "Thursday night: mostly clear, low around 22",
-    "Light northwest wind of up to 5 mph during the day"
-   ],
-   "caption": "Bethlehem can expect sunshine on Thursday, December 31, with a high near 44 degrees, according to the National Weather Service. Winds will be light, coming from the northwest at no more than 5 mph. Anyone out late on New Year's Eve should dress for the cold: Thursday night will be mostly clear and nearly calm, with the temperature dropping to around 22 degrees.",
-   "photo_ids": [
-    "hill-to-hill-bridge",
-    "blast-furnaces",
-    "lehigh-river"
-   ],
-   "priority": 50,
-   "source": "National Weather Service",
-   "url": "https://www.weather.gov/phi/",
-   "expires": "2026-12-31T13:00:03.899959-05:00"
-  },
   {
    "category": "Events",
    "headline": "Christkindlmarkt draws a record 200,456 visitors",
@@ -69,6 +60,21 @@
    "source": "ArtsQuest",
    "url": "https://www.artsquest.org/the-34th-annual-christkindlmarkt-pres-by-univest-financial-celebrates-record-breaking-attendance/",
    "expires": "2027-01-03T19:17:52.518326-05:00"
+  },
+  {
+   "category": "Business",
+   "headline": "Lehigh Valley airport sets November passenger record",
+   "points": [
+    "98,034 passengers in November 2026, up 12.9% from a year earlier",
+    "Air cargo fell 6.9% to about 20.5 million pounds",
+    "TSA PreCheck enrollment sessions run through January 22"
+   ],
+   "caption": "Lehigh Valley International Airport had its busiest November on record, with 98,034 passengers in 2026. That is 12.9% more than the 86,801 counted in November 2025. The airport credits Thanksgiving travel and added airline seats. Air cargo went the other way, falling 6.9% to about 20.5 million pounds. The airport will also host two weeks of TSA PreCheck enrollment and renewal in January, ending January 22. Applicants need a REAL ID compliant document and must pay a non-refundable $76.75 fee.",
+   "photo_ids": [],
+   "priority": 6,
+   "source": "Lehigh Valley International Airport",
+   "url": "https://www.flyabe.com/media-center/airport-news/rush-of-holiday-travelers/",
+   "expires": "2027-01-04T09:15:39.242847-05:00"
   },
   {
    "category": "Events",
@@ -127,6 +133,38 @@
   },
   {
    "category": "Arts",
+   "headline": "Irish Twelfth Night show at the Ice House January 2",
+   "points": [
+    "Saturday, January 2, at 7 p.m.; doors open at 6:15 p.m.",
+    "Celtic band The Chivalrous Crickets with Lehigh Valley artists",
+    "Tickets are $25, with snacks and wassail included"
+   ],
+   "caption": "Celtic band The Chivalrous Crickets will join Lehigh Valley artists for \"Twelfth Night in Ireland\" on Saturday, January 2, at the Charles A. Brown Ice House. The family show explores Irish Christmas customs, including St. Stephen's Day processions and Nollaig na mBan, through music, social dancing, theater and games. Doors open at 6:15 p.m., seating starts at 6:30 and the show begins at 7. Tickets cost $25 and include snacks and wassail.",
+   "photo_ids": [],
+   "priority": 5,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/twelfth-night-in-ireland-a-musical-christmas-spectacle/",
+   "expires": "2027-01-02T19:00:00-05:00"
+  },
+  {
+   "category": "Community",
+   "headline": "Drive-by food pantry drop-off set for January 3",
+   "points": [
+    "Sunday, January 3, from 9:30 to 11:30 a.m., rain or shine",
+    "Central Moravian Christian Education building lot, off New Street",
+    "Cereal, tea bags, canned fruit and spaghetti sauce are requested"
+   ],
+   "caption": "Volunteers will collect food pantry donations on Sunday, January 3, from 9:30 to 11:30 a.m. in the parking lot of Central Moravian Church's Christian Education building. The driveway is off New Street, next to the Kemerer Museum. Requested items include cereal, individually wrapped tea bags, canned fruit, spaghetti sauce and evaporated milk, and other food is welcome too. The collection goes ahead rain or shine.",
+   "photo_ids": [
+    "moravian-church-winter"
+   ],
+   "priority": 5,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/drive-by-drop-off-donations-for-food-pantry-13/",
+   "expires": "2027-01-03T08:30:00-05:00"
+  },
+  {
+   "category": "Arts",
    "headline": "Sign-up opens for classes at ArtsQuest Creative Factory",
    "points": [
     "Classes run from January 8 to February 12",
@@ -156,6 +194,21 @@
    "source": "City of Bethlehem events calendar",
    "url": "https://www.bethlehempa.org/event/old-bethlehem-walking-tour-445/",
    "expires": "2026-12-31T13:00:00-05:00"
+  },
+  {
+   "category": "Events",
+   "headline": "Free First Day Hike at Jacobsburg on January 1",
+   "points": [
+    "Friday, January 1, at 10 a.m. at Jacobsburg State Park",
+    "Three-mile interpretive hike in Northampton County",
+    "Dress in layers and check conditions before heading out"
+   ],
+   "caption": "Jacobsburg State Park in Northampton County will host a free First Day Hike on Friday, January 1, at 10 a.m. The three-mile interpretive walk is on a list of New Year's hikes compiled by the Delaware & Lehigh National Heritage Corridor, which also includes outings in Bucks County. For winter trips, the organization advises checking the weather and road conditions, dressing in layers, slowing down on snow or ice, and carrying a light, food and water.",
+   "photo_ids": [],
+   "priority": 4,
+   "source": "Delaware & Lehigh National Heritage Corridor",
+   "url": "https://delawareandlehigh.org/blog/dirt-on-the-trail-winter-2026/",
+   "expires": "2027-01-01T10:00:00-05:00"
   },
   {
    "category": "Events",
@@ -272,6 +325,21 @@
    "expires": "2027-01-02T02:29:03.899959-05:00"
   },
   {
+   "category": "Community",
+   "headline": "Rose Garden Farmers Market set for January 2",
+   "points": [
+    "Saturday, January 2, at 9 a.m.",
+    "Held in the historic Bethlehem Rose Garden",
+    "Produce, baked goods, meat, coffee, flowers and dog treats"
+   ],
+   "caption": "The Bethlehem Rose Garden Farmers Market is listed for Saturday, January 2, starting at 9 a.m. Now in its 10th year, the market brings local farmers, artisans and service providers together in the historic Rose Garden. Shoppers can look for fresh produce, bread and baked goods, prepared foods, meat, coffee, tea, cut flowers and dog treats. The park has paved paths, picnic tables and parking.",
+   "photo_ids": [],
+   "priority": 4,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/bethlehem-rose-garden-farmers-market-3/2027-01-02/",
+   "expires": "2027-01-02T09:00:00-05:00"
+  },
+  {
    "category": "Events",
    "headline": "David Bowie tribute comes to Musikfest Café January 2",
    "points": [
@@ -310,6 +378,39 @@
    "expires": "2027-01-03T19:17:52.518326-05:00"
   },
   {
+   "category": "Community",
+   "headline": "Bethlehem library staff share favorite reads of 2026",
+   "points": [
+    "Picks include older books as well as recent ones",
+    "\"East of Eden\" and \"Dungeon Crawler Carl\" made the list",
+    "Children's and middle-grade titles are included"
+   ],
+   "caption": "Bethlehem Area Public Library staff have shared their favorite books they read in 2026. The picks did not have to be new, only read and loved this year. They range from John Steinbeck's \"East of Eden\" to Matt Dinniman's \"Dungeon Crawler Carl\" and Elizabeth Strout's \"The Things We Never Say.\" For younger readers, staff suggest \"The Miraculous Journey of Edward Tulane\" and the graphic novel \"New Girl.\" Josh recommends the audiobook of Jeff Hiller's \"Actresses of a Certain Age.\"",
+   "photo_ids": [
+    "payrow-plaza",
+    "civic-center"
+   ],
+   "priority": 4,
+   "source": "Bethlehem Area Public Library",
+   "url": "https://www.bapl.org/our-favorite-books-we-read-this-year/",
+   "expires": "2027-01-04T09:15:39.242847-05:00"
+  },
+  {
+   "category": "Arts",
+   "headline": "Free standup open mic series starts January 5",
+   "points": [
+    "Tuesday, January 5, at 7:30 p.m. at ArtsQuest Creative Factory",
+    "List opens at 7 p.m.; up to 20 performers are picked at random",
+    "Ages 13 and up; those under 18 need a parent or guardian"
+   ],
+   "caption": "A new round of free standup comedy open mics begins Tuesday, January 5, at the ArtsQuest Creative Factory, 25 W. Third Street. The list opens at 7 p.m. and the show starts at 7:30. Performers are chosen at random, with a limit of 20, and both beginners and experienced comics are welcome. The series continues on Tuesdays through February 16, except January 19. Shows contain adult language, and visitors aged 13 to 17 must come with a parent or guardian.",
+   "photo_ids": [],
+   "priority": 4,
+   "source": "ArtsQuest / SteelStacks",
+   "url": "https://www.artsquest.org/event/warm-up-standup-january-5/",
+   "expires": "2027-01-05T19:30:00-05:00"
+  },
+  {
    "category": "Events",
    "headline": "Sayre Mansion serves afternoon tea on December 31",
    "points": [
@@ -323,6 +424,21 @@
    "source": "City of Bethlehem events calendar",
    "url": "https://www.bethlehempa.org/event/afternoon-tea-at-the-sayre-mansion-79/",
    "expires": "2026-12-31T14:00:00-05:00"
+  },
+  {
+   "category": "Arts",
+   "headline": "Godfrey Daniels hosts open mike night January 3",
+   "points": [
+    "Sunday, January 3, at 7 p.m. at 7 E. Fourth Street",
+    "A Scrabble tile draw before the music sets the playing order",
+    "Sets usually run three songs or 15 minutes"
+   ],
+   "caption": "Musicians can take the stage at Godfrey Daniels on Sunday, January 3, when the Fourth Street venue holds its first-Sunday open mike night. Andrew Dunn hosts, and music starts at 7 p.m. after a Scrabble tile draw for the playing order. Late arrivals are added to the end of the list. Sets usually last three songs or 15 minutes, but may be shorter on busy nights. The open mike now takes place on the first and third Sundays of each month.",
+   "photo_ids": [],
+   "priority": 3,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/first-sunday-open-mike-night-21/",
+   "expires": "2027-01-03T19:00:00-05:00"
   },
   {
    "category": "Education",
@@ -396,6 +512,32 @@
    "time": "2026-12-30T20:48:10.335876-05:00",
    "status": "published",
    "ig_id": "17963661012312429"
+  },
+  {
+   "category": "Weather",
+   "headline": "Sunny and 44 on New Year's Eve, then a cold night",
+   "points": [
+    "Thursday, December 31: sunny, high near 44",
+    "Thursday night: mostly clear, low around 22",
+    "Light northwest wind of up to 5 mph during the day"
+   ],
+   "caption": "Bethlehem can expect sunshine on Thursday, December 31, with a high near 44 degrees, according to the National Weather Service. Winds will be light, coming from the northwest at no more than 5 mph. Anyone out late on New Year's Eve should dress for the cold: Thursday night will be mostly clear and nearly calm, with the temperature dropping to around 22 degrees.",
+   "photo_ids": [
+    "hill-to-hill-bridge",
+    "blast-furnaces",
+    "lehigh-river"
+   ],
+   "priority": 50,
+   "source": "National Weather Service",
+   "url": "https://www.weather.gov/phi/",
+   "expires": "2026-12-31T13:00:03.899959-05:00",
+   "media": "posts/20261231-0915-sunny-and-44-on-new-year-s-eve-then-a-cold-night.mp4",
+   "photo_id": "hill-to-hill-bridge",
+   "photo": {
+    "credit": "File photo: Shuvaev, CC BY-SA 3.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Hill_to_Hill_Bridge,_Bethlehem_PA_01.JPG This graphic is shared under the same license."
+   },
+   "time": "2026-12-31T09:15:39.242847-05:00",
+   "status": "ready"
   }
  ]
 }
