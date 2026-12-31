@@ -47,21 +47,6 @@
  },
  "queue": [
   {
-   "category": "Arts",
-   "headline": "Sign-up opens for classes at ArtsQuest Creative Factory",
-   "points": [
-    "Classes run from January 8 to February 12",
-    "Painting, printmaking, ceramics, jewelry and more",
-    "Options for adults, families, children and all skill levels"
-   ],
-   "caption": "Registration is open for the first round of visual arts classes at the new ArtsQuest Creative Factory. Sessions are available from January 8 to February 12, for everyone from beginners to advanced students. Subjects include drawing, painting, printmaking, digital art, fiber arts, jewelry and ceramics. There are also family and children's classes, one-day workshops, an Art Hive for people 50 and over, and a course on bookkeeping and taxes for artists. The full list and registration are on the ArtsQuest website.",
-   "photo_ids": [],
-   "priority": 5,
-   "source": "ArtsQuest",
-   "url": "https://www.artsquest.org/registration-now-open-for-classes-at-the-new-artsquest-creative-factory-powered-by-ppl/",
-   "expires": "2027-01-03T19:17:52.518326-05:00"
-  },
-  {
    "category": "Events",
    "headline": "Free First Day Hike at Jacobsburg on January 1",
    "points": [
@@ -570,6 +555,26 @@
    "time": "2026-12-31T16:06:30.104256-05:00",
    "status": "published",
    "ig_id": "18143200964503450"
+  },
+  {
+   "category": "Arts",
+   "headline": "Sign-up opens for classes at ArtsQuest Creative Factory",
+   "points": [
+    "Classes run from January 8 to February 12",
+    "Painting, printmaking, ceramics, jewelry and more",
+    "Options for adults, families, children and all skill levels"
+   ],
+   "caption": "Registration is open for the first round of visual arts classes at the new ArtsQuest Creative Factory. Sessions are available from January 8 to February 12, for everyone from beginners to advanced students. Subjects include drawing, painting, printmaking, digital art, fiber arts, jewelry and ceramics. There are also family and children's classes, one-day workshops, an Art Hive for people 50 and over, and a course on bookkeeping and taxes for artists. The full list and registration are on the ArtsQuest website.",
+   "photo_ids": [],
+   "priority": 5,
+   "source": "ArtsQuest",
+   "url": "https://www.artsquest.org/registration-now-open-for-classes-at-the-new-artsquest-creative-factory-powered-by-ppl/",
+   "expires": "2027-01-03T19:17:52.518326-05:00",
+   "media": "posts/20261231-1836-sign-up-opens-for-classes-at-artsquest-creative-fa.jpg",
+   "photo_id": null,
+   "photo": null,
+   "time": "2026-12-31T18:36:25.739348-05:00",
+   "status": "ready"
   }
  ]
 }
