@@ -74,7 +74,7 @@ GitHub → Settings → Secrets and variables → Actions → **Variables** → 
 - **Haberin kendi fotoğrafı için:** Kaynaktan yazılı izin alıp adını listeye ekleyin, örneğin `"photo_permission_sources": ["ArtsQuest"]`. Ad, gönderideki "Source" satırıyla aynı olmalı.
 
 ## Nasıl çalışır
-1. `sources.py` kaynakları toplar, `writer.py` Claude ile seçer ve yazar.
+1. `sources.py` kaynakları toplar (belediye haberleri ve etkinlik takvimi, ArtsQuest, Lehigh ve Moravian üniversiteleri, Lehigh sporları, kütüphane, havalimanı, D&L yolu, hava durumu), `writer.py` Claude ile seçer ve yazar.
 2. İkinci bir Claude çağrısı her metni kaynakla karşılaştırır; uyuşmayan gönderi atılır.
 3. Kalanlar öncelik sırasına girer; her turda en fazla bir gönderi yayınlanır.
 4. Başarısız yayın tekrar denenmez (çift gönderi olmasın diye); GitHub size hata e-postası gönderir.

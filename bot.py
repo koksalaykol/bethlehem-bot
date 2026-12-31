@@ -54,13 +54,25 @@ def caption(p):
             + f"Independent page, not affiliated with the City of Bethlehem.\n\n{tags}")[:2200]
 
 
-def draft_posts(items, now):
+def expiry(item, stale_after):
+    """Kaynagin suresi ile Claude'un belirttigi andan erken olani."""
+    end = when(item["expires"])
+    try:
+        stale = when(stale_after)
+    except (TypeError, ValueError):
+        return end
+    return min(end, stale if stale.tzinfo else stale.replace(tzinfo=sources.TZ))
+
+
+def draft_posts(items, now, earlier=()):
     """Yeni haberleri Claude'a yazdirir ve dogrulatir; yalnizca gecenleri dondurur."""
     good = []
-    for it, d in writer.write(items, now, CFG["model"]):
+    for it, d in writer.write(items, now, CFG["model"], earlier):
         why = None
         if not d.publish:
             why = d.reason
+        elif it["kind"] not in ("alert", "forecast") and expiry(it, d.stale_after) <= now:
+            why = "suresi gecmis"
         elif d.sensitive and CFG["skip_sensitive"]:
             why = f"hassas konu: {d.reason}"
         else:
@@ -71,7 +83,8 @@ def draft_posts(items, now):
         if not why:
             good.append({**d.model_dump(include={"category", "headline", "points", "caption", "photo_ids"}),
                          "priority": 100 if it["kind"] == "alert" else 50 if it["kind"] == "forecast" else d.priority,
-                         "source": it["source"], "url": it["url"], "expires": it["expires"]})
+                         "source": it["source"], "url": it["url"],
+                         "expires": it["expires"] if it["kind"] in ("alert", "forecast") else expiry(it, d.stale_after).isoformat()})
     return good
 
 
@@ -81,11 +94,16 @@ def fresh(state, now):
     return items[:CFG["max_new_items_per_run"]]
 
 
+def headlines(state):
+    return [p["headline"] for p in state["queue"] + state["posts"][-60:]]
+
+
 def preview(now):
     out = ROOT / "preview"
     out.mkdir(exist_ok=True)
     used = []
-    for n, p in enumerate(draft_posts(fresh(load(), now), now), 1):
+    state = load()
+    for n, p in enumerate(draft_posts(fresh(state, now), now, headlines(state)), 1):
         p["photo"] = photos.choose(p, used, CFG["photo_permission_sources"], out)
         used.append((p["photo"] or {}).get("id"))
         design.render(p, out / f"{n}.jpg")
@@ -99,7 +117,7 @@ def prepare(now):
     state = load()
     items = fresh(state, now)
     if items:
-        state["queue"] += draft_posts(items, now)
+        state["queue"] += draft_posts(items, now, headlines(state))
         state["seen"].update({i["key"]: now.isoformat() for i in items})
     # 120 gunden eski kayitlar gerekmez: haber yasi ve etkinlik penceresi daha kisa.
     state["seen"] = {k: v for k, v in state["seen"].items() if now - when(v) < timedelta(days=120)}

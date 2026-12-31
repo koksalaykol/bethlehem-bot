@@ -1,7 +1,7 @@
 """Haber kaynaklari. Yalnizca resmi / otomatik erisime acik kaynaklar kullanilir.
 
-WFMZ, LehighValleyNews ve lehighvalleylive robots.txt ile yapay zeka botlarini
-engelledigi icin bilerek eklenmedi; yazili izin alinirsa buraya eklenebilir.
+WFMZ, LehighValleyNews, lehighvalleylive ve National Museum of Industrial History
+robots.txt ile yapay zeka botlarini engelledigi icin bilerek eklenmedi; yazili izin alinirsa buraya eklenebilir.
 """
 import html
 import re
@@ -16,11 +16,18 @@ from bs4 import BeautifulSoup
 TZ = ZoneInfo("America/New_York")
 UA = {"User-Agent": "BethlehemNewsReader/1.0"}
 LAT_LON = "40.6259,-75.3705"
+# Ad, adres, kabul edilen en fazla yas (gun; None = config). Spor haberi hizla eskir.
 FEEDS = [
-    ("ArtsQuest", "https://www.artsquest.org/feed/"),
-    ("Lehigh University", "https://news.lehigh.edu/rss.xml"),
-    ("Bethlehem Area Public Library", "https://www.bapl.org/feed/"),
+    ("ArtsQuest", "https://www.artsquest.org/feed/", None),
+    ("Lehigh University", "https://news.lehigh.edu/rss.xml", None),
+    ("Moravian University", "https://news.moravian.edu/feed/", None),
+    ("Bethlehem Area Public Library", "https://www.bapl.org/feed/", None),
+    ("Lehigh Valley International Airport", "https://www.flyabe.com/feed/", None),
+    ("Delaware & Lehigh National Heritage Corridor", "https://delawareandlehigh.org/feed/", None),
+    ("Lehigh Athletics", "https://lehighsports.com/api/v2/rss/xml", 2),
 ]
+# Belediyenin tanitim sitesi, "Crawl-delay: 10" istiyor: tek istek yapilir, etkinlik sayfalari acilmaz.
+CITY_EVENTS = ("City of Bethlehem events calendar", "https://www.bethlehempa.org")
 MAX_TEXT = 8000
 
 
@@ -70,11 +77,12 @@ def city_news(now, cfg):
     return out
 
 
-def feed_news(name, url, now, cfg):
+def feed_news(name, url, now, cfg, max_age=None):
     out = []
+    age = max_age or cfg["news_max_age_days"]
     for i in ET.fromstring(get(url).content).iter("item"):
         day = parsedate_to_datetime(i.findtext("pubDate")).astimezone(TZ)
-        if now - day > timedelta(days=cfg["news_max_age_days"]):
+        if now - day > timedelta(days=age):
             continue
         body = i.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or i.findtext("description")
         link = i.findtext("link").strip()
@@ -82,12 +90,13 @@ def feed_news(name, url, now, cfg):
         if len(text) < 600:
             text = f"{text} {page_text(link)}"
         out.append(item(link, name, clean(i.findtext("title")), f"Published {day:%B %d, %Y}. {text}", link,
-                        now + timedelta(days=cfg["queue_max_days"])))
+                        now + timedelta(days=min(age, cfg["queue_max_days"]))))
     return out
 
 
-def events(now, cfg):
-    data = get("https://www.artsquest.org/wp-json/tribe/events/v1/events", per_page=50,
+def events(now, cfg, source="ArtsQuest / SteelStacks", site="https://www.artsquest.org", pages=True):
+    """The Events Calendar kullanan bir sitenin etkinlikleri; pages=False ise etkinlik sayfasi acilmaz."""
+    data = get(f"{site}/wp-json/tribe/events/v1/events", per_page=50,
                start_date=now.strftime("%Y-%m-%d %H:%M:%S"),
                end_date=(now + timedelta(days=cfg["events_days_ahead"])).strftime("%Y-%m-%d 23:59:59")).json()
     out, titles = [], set()
@@ -99,10 +108,13 @@ def events(now, cfg):
         if "Cinema" in venue or e["all_day"] or start <= now or title in titles:
             continue
         titles.add(title)
+        about = clean(e["description"])
+        if not pages and len(about) < 200:
+            continue
         text = (f"Event: {title}. Starts {start:%A, %B %d, %Y at %I:%M %p}. Venue: {venue or 'not stated'}. "
-                f"Price: {html.unescape(e['cost'] or 'not stated')}. {clean(e['description'])} {page_text(e['url'])}")
+                f"Price: {html.unescape(e['cost'] or 'not stated')}. {about} {page_text(e['url']) if pages else ''}")
         # Anahtar baslik + ay: haftalik tekrarlar ayda bir kez paylasilir.
-        out.append(item(f"event:{title}:{start:%Y-%m}", "ArtsQuest / SteelStacks", title, text, e["url"], start, "event"))
+        out.append(item(f"event:{title}:{start:%Y-%m}", source, title, text, e["url"], start, "event"))
     return out
 
 
@@ -129,8 +141,8 @@ def weather(now, cfg):
 def collect(now, cfg):
     """Tum kaynaklari toplar; bir kaynagin bozulmasi digerlerini durdurmaz."""
     jobs = [("weather", lambda: weather(now, cfg)), ("city", lambda: city_news(now, cfg)),
-            ("events", lambda: events(now, cfg))]
-    jobs += [(n, lambda n=n, u=u: feed_news(n, u, now, cfg)) for n, u in FEEDS]
+            ("events", lambda: events(now, cfg)), ("city events", lambda: events(now, cfg, *CITY_EVENTS, pages=False))]
+    jobs += [(n, lambda n=n, u=u, a=a: feed_news(n, u, now, cfg, a)) for n, u, a in FEEDS]
     items, failed = [], []
     for name, job in jobs:
         try:

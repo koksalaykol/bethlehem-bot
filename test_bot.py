@@ -23,7 +23,7 @@ def make(key, title, kind="event", hours=5):
 def draft(n, **kw):
     return writer.Draft(**{**dict(id=n, publish=True, sensitive=False, reason="r", category="Events", priority=5,
                                   headline=f"Headline {n}", points=["one", "two"], caption="Body.",
-                                  photo_ids=[]), **kw})
+                                  photo_ids=[], stale_after=None), **kw})
 
 
 class Flow(unittest.TestCase):
@@ -68,6 +68,14 @@ class Flow(unittest.TestCase):
         s = self.prepare([make("w", "Flood", "alert")], [draft(0, category="Weather")], now=night)
         self.assertEqual(len(s["posts"]), 1)
 
+    def test_stale_after_shortens_life(self):
+        early = NOW.replace(hour=3)
+        s = self.prepare([make("a", "A", hours=30), make("b", "B", hours=30), make("c", "C", hours=30)],
+                         [draft(0, stale_after="2027-01-02T14:00:00"), draft(1, stale_after="2027-01-01T14:00:00"),
+                          draft(2, stale_after="bozuk")], now=early)
+        self.assertEqual([q["headline"] for q in s["queue"]], ["Headline 0", "Headline 2"])
+        self.assertEqual(bot.when(s["queue"][0]["expires"]), NOW.replace(hour=14))
+
     def test_expired_items_leave_queue(self):
         self.prepare([make("a", "A", hours=20)], [draft(0)], now=NOW.replace(hour=3))
         s = self.prepare([], [], now=NOW + timedelta(hours=21))
@@ -75,7 +83,7 @@ class Flow(unittest.TestCase):
 
     def test_daily_limit(self):
         n = bot.CFG["max_posts_per_day"]
-        posts = [{"time": NOW.isoformat(), "status": "published"}] * n
+        posts = [{"time": NOW.isoformat(), "status": "published", "headline": "h"}] * n
         bot.save({"seen": {}, "queue": [], "posts": posts})
         s = self.prepare([make("a", "A")], [draft(0)])
         self.assertEqual((len(s["posts"]), len(s["queue"])), (n, 1))

@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 NAVY, GOLD, CREAM, MUTED = "#10233F", "#F6B93B", "#F7F1E3", "#A9B6CA"
 ACCENT = {"City": "#F6B93B", "Events": "#FF8A5B", "Weather": "#6EC1FF", "Arts": "#E58CC5",
-          "Education": "#7ED6A5", "Community": "#F6B93B", "Business": "#B9A5FF"}
+          "Education": "#7ED6A5", "Community": "#F6B93B", "Business": "#B9A5FF", "Sports": "#FF7C7C"}
 W, M = 1080, 84
 FPS, SECONDS = 30, 9
 SWAP = str.maketrans({"\u2019": "'", "\u2018": "'", "\u201c": '"', "\u201d": '"', "\u2013": "-", "\u2014": "-",
