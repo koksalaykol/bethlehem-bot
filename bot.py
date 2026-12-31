@@ -113,6 +113,12 @@ def preview(now):
     print("Onizlemeler:", out)
 
 
+def allowed_by_now(hour):
+    """Gunluk siniri yayin saatlerine yayar: bu saate kadar en fazla kac gonderi cikmis olabilir."""
+    start, end = CFG["posting_hours"]
+    return (hour - start) * CFG["max_posts_per_day"] // (end - start) + 1 if start <= hour < end else 0
+
+
 def prepare(now):
     state = load()
     items = fresh(state, now)
@@ -128,10 +134,9 @@ def prepare(now):
         if p["status"] == "ready":
             p["status"] = "abandoned"
     today = [p for p in state["posts"] if when(p["time"]).date() == now.date() and p["status"] == "published"]
-    start, end = CFG["posting_hours"]
     top = state["queue"][0] if state["queue"] else None
     urgent = top and top["priority"] == 100
-    if top and (urgent or (start <= now.hour < end and len(today) < CFG["max_posts_per_day"])):
+    if top and (urgent or len(today) < allowed_by_now(now.hour)):
         slug = re.sub(r"[^a-z0-9]+", "-", design.plain(top["headline"]).lower()).strip("-")[:50]
         name = f"posts/{now:%Y%m%d-%H%M}-{slug}"
         (ROOT / "posts").mkdir(exist_ok=True)

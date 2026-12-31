@@ -88,6 +88,14 @@ class Flow(unittest.TestCase):
         s = self.prepare([make("a", "A")], [draft(0)])
         self.assertEqual((len(s["posts"]), len(s["queue"])), (n, 1))
 
+    def test_posts_are_spread_over_the_day(self):
+        with mock.patch.dict(bot.CFG, {"posting_hours": [7, 22], "max_posts_per_day": 10}):
+            sent = []
+            for h in range(24):
+                if len(sent) < bot.allowed_by_now(h):
+                    sent.append(h)
+        self.assertEqual(sent, [7, 9, 10, 12, 13, 15, 16, 18, 19, 21])
+
     def test_publish_once(self):
         self.prepare([make("a", "A")], [draft(0)])
         calls = []

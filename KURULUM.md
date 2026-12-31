@@ -57,7 +57,7 @@ GitHub → Settings → Secrets and variables → Actions → **Variables** → 
 | Ayar | Anlamı |
 |---|---|
 | `instagram_username` | Yayın yapılacak hesap. Anahtar birden fazla hesaba erişiyorsa zorunlu. |
-| `max_posts_per_day` | Günlük en fazla gönderi (10). Acil hava uyarıları sınıra takılmaz. |
+| `max_posts_per_day` | Günlük en fazla gönderi (10); yayın saatlerine eşit yayılır. Acil hava uyarıları sınıra takılmaz. |
 | `posting_hours` | Bethlehem saatiyle yayın aralığı (07-22). Acil hava uyarıları her saat çıkar. |
 | `skip_sensitive` | Ölüm, suç, kaza, suçlama ve siyaset içeren haberleri atlar. |
 | `label_as_ai_generated` | Gönderiye Instagram'ın yapay zekâ etiketini ekler. |
