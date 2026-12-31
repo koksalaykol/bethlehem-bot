@@ -44,25 +44,6 @@
  "queue": [
   {
    "category": "Events",
-   "headline": "Steelworkers' Archives walking tour set for December 31",
-   "points": [
-    "Thursday, December 31, 11 AM, rain or shine",
-    "Starts in the museum lobby at 602 E. Second Street",
-    "$15 per person, free for ages 12 and under"
-   ],
-   "caption": "A Steelworkers' Archives walking tour of the former Bethlehem Steel plant site is scheduled for Thursday, December 31, at 11 AM. Former steelworkers or guides they trained lead the walk, which includes the Hoover-Mason Trestle and lasts a little over an hour. It leaves from the lobby of the National Museum of Industrial History, 602 E. Second Street. Tickets cost $15 and are free for ages 12 and under. Free parking is available across the street. Sales are final.",
-   "photo_ids": [
-    "hoover-mason-trestle",
-    "furnace-pipes",
-    "blast-furnaces"
-   ],
-   "priority": 5,
-   "source": "ArtsQuest / SteelStacks",
-   "url": "https://www.artsquest.org/event/steelworkers-archives-walking-tours-12-31-2026/",
-   "expires": "2026-12-31T11:00:00-05:00"
-  },
-  {
-   "category": "Events",
    "headline": "Christmas carriage rides downtown run through January 3",
    "points": [
     "Rides leave every 20 minutes from 3 to 9 PM",
