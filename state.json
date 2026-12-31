@@ -42,24 +42,10 @@
   "event:Warm Up: Standup Open Mic:2027-01": "2026-12-31T09:15:39.242847-05:00",
   "event:Dina Hall:2027-01": "2026-12-31T12:35:28.645034-05:00",
   "event:2027 Bingo monthly fundraiser for the Society of St. Joseph of Bethlehem:2027-01": "2026-12-31T12:35:28.645034-05:00",
-  "event:Old Bethlehem Walking Tour:2027-01": "2026-12-31T13:25:20.563721-05:00"
+  "event:Old Bethlehem Walking Tour:2027-01": "2026-12-31T13:25:20.563721-05:00",
+  "event:Horse-Drawn Christmas Carriage Rides though Historic Downtown Bethlhehem:2027-01": "2026-12-31T15:05:34.790422-05:00"
  },
  "queue": [
-  {
-   "category": "Arts",
-   "headline": "Irish Twelfth Night show at the Ice House January 2",
-   "points": [
-    "Saturday, January 2, at 7 p.m.; doors open at 6:15 p.m.",
-    "Celtic band The Chivalrous Crickets with Lehigh Valley artists",
-    "Tickets are $25, with snacks and wassail included"
-   ],
-   "caption": "Celtic band The Chivalrous Crickets will join Lehigh Valley artists for \"Twelfth Night in Ireland\" on Saturday, January 2, at the Charles A. Brown Ice House. The family show explores Irish Christmas customs, including St. Stephen's Day processions and Nollaig na mBan, through music, social dancing, theater and games. Doors open at 6:15 p.m., seating starts at 6:30 and the show begins at 7. Tickets cost $25 and include snacks and wassail.",
-   "photo_ids": [],
-   "priority": 5,
-   "source": "City of Bethlehem events calendar",
-   "url": "https://www.bethlehempa.org/event/twelfth-night-in-ireland-a-musical-christmas-spectacle/",
-   "expires": "2027-01-02T19:00:00-05:00"
-  },
   {
    "category": "Community",
    "headline": "Drive-by food pantry drop-off set for January 3",
@@ -555,6 +541,26 @@
    "time": "2026-12-31T13:25:20.563721-05:00",
    "status": "published",
    "ig_id": "18116440661189615"
+  },
+  {
+   "category": "Arts",
+   "headline": "Irish Twelfth Night show at the Ice House January 2",
+   "points": [
+    "Saturday, January 2, at 7 p.m.; doors open at 6:15 p.m.",
+    "Celtic band The Chivalrous Crickets with Lehigh Valley artists",
+    "Tickets are $25, with snacks and wassail included"
+   ],
+   "caption": "Celtic band The Chivalrous Crickets will join Lehigh Valley artists for \"Twelfth Night in Ireland\" on Saturday, January 2, at the Charles A. Brown Ice House. The family show explores Irish Christmas customs, including St. Stephen's Day processions and Nollaig na mBan, through music, social dancing, theater and games. Doors open at 6:15 p.m., seating starts at 6:30 and the show begins at 7. Tickets cost $25 and include snacks and wassail.",
+   "photo_ids": [],
+   "priority": 5,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/twelfth-night-in-ireland-a-musical-christmas-spectacle/",
+   "expires": "2027-01-02T19:00:00-05:00",
+   "media": "posts/20261231-1505-irish-twelfth-night-show-at-the-ice-house-january-.jpg",
+   "photo_id": null,
+   "photo": null,
+   "time": "2026-12-31T15:05:34.790422-05:00",
+   "status": "ready"
   }
  ]
 }
