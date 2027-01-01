@@ -49,25 +49,6 @@
  "queue": [
   {
    "category": "Sports",
-   "headline": "Lehigh first-year Dean Bechtold wins Midlands title",
-   "points": [
-    "Bechtold went 4-0 at 285 pounds and beat the top seed 13-1 in the final",
-    "Logan Rozynski (157) and Brady Collins (174) finished second",
-    "Caden Rogers took third place at 197 pounds"
-   ],
-   "caption": "Lehigh first-year Dean Bechtold won the heavyweight title at the Ken Kraft Midlands Championships, which ended Wednesday, December 30, in Evanston, Illinois. He won all four of his bouts, including a 13-1 decision over top seed Carter Neves of Central Michigan in the final. Bechtold is the ninth Lehigh undergraduate to win a Midlands title and the first since 2023. Teammates Logan Rozynski and Brady Collins were runners-up in their weight classes, and senior Caden Rogers placed third at 197 pounds.",
-   "photo_ids": [
-    "linderman-library",
-    "drown-hall",
-    "taylor-college"
-   ],
-   "priority": 4,
-   "source": "Lehigh Athletics",
-   "url": "https://lehighsports.com/news/2026/12/30/mens-wrestling-bechtold-wins-heavyweight-title-as-four-mountain-hawks-place-at-midlands",
-   "expires": "2027-01-02T02:29:03.899959-05:00"
-  },
-  {
-   "category": "Sports",
    "headline": "Lehigh women wrestlers take third at Midlands",
    "points": [
     "Alex Alli won the 160-pound title with a 5-0 record",
@@ -618,6 +599,32 @@
    "time": "2027-01-01T07:13:35.933064-05:00",
    "status": "published",
    "ig_id": "18153078271579038"
+  },
+  {
+   "category": "Sports",
+   "headline": "Lehigh first-year Dean Bechtold wins Midlands title",
+   "points": [
+    "Bechtold went 4-0 at 285 pounds and beat the top seed 13-1 in the final",
+    "Logan Rozynski (157) and Brady Collins (174) finished second",
+    "Caden Rogers took third place at 197 pounds"
+   ],
+   "caption": "Lehigh first-year Dean Bechtold won the heavyweight title at the Ken Kraft Midlands Championships, which ended Wednesday, December 30, in Evanston, Illinois. He won all four of his bouts, including a 13-1 decision over top seed Carter Neves of Central Michigan in the final. Bechtold is the ninth Lehigh undergraduate to win a Midlands title and the first since 2023. Teammates Logan Rozynski and Brady Collins were runners-up in their weight classes, and senior Caden Rogers placed third at 197 pounds.",
+   "photo_ids": [
+    "linderman-library",
+    "drown-hall",
+    "taylor-college"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/30/mens-wrestling-bechtold-wins-heavyweight-title-as-four-mountain-hawks-place-at-midlands",
+   "expires": "2027-01-02T02:29:03.899959-05:00",
+   "media": "posts/20270101-0943-lehigh-first-year-dean-bechtold-wins-midlands-titl.jpg",
+   "photo_id": "linderman-library",
+   "photo": {
+    "credit": "File photo: Joseph Giansante '76, CC BY-SA 3.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Lehigh_Linderman_Library.jpg This graphic is shared under the same license."
+   },
+   "time": "2027-01-01T09:43:14.762175-05:00",
+   "status": "ready"
   }
  ]
 }
