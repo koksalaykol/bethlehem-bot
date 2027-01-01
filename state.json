@@ -44,9 +44,28 @@
   "event:2027 Bingo monthly fundraiser for the Society of St. Joseph of Bethlehem:2027-01": "2026-12-31T12:35:28.645034-05:00",
   "event:Old Bethlehem Walking Tour:2027-01": "2026-12-31T13:25:20.563721-05:00",
   "event:Horse-Drawn Christmas Carriage Rides though Historic Downtown Bethlhehem:2027-01": "2026-12-31T15:05:34.790422-05:00",
-  "forecast:2027-01-01": "2027-01-01T00:37:35.572986-05:00"
+  "forecast:2027-01-01": "2027-01-01T00:37:35.572986-05:00",
+  "https://lehighsports.com/news/2027/1/1/mens-basketball-lehigh-hosts-boston-u-saturday-in-patriot-league-championship-rematch": "2027-01-01T13:57:09.289406-05:00",
+  "https://lehighsports.com/news/2027/1/1/womens-basketball-lehigh-heads-to-boston-to-take-on-boston-university-in-second-patriot-league-contest": "2027-01-01T13:57:09.289406-05:00"
  },
  "queue": [
+  {
+   "category": "Sports",
+   "headline": "Lehigh men host Boston U. in title rematch January 2",
+   "points": [
+    "Tip-off is at 2 p.m. Saturday, January 2, at Stabler Arena",
+    "Lehigh beat BU 74-60 in last season's Patriot League final",
+    "Lehigh is 6-8 overall; Boston University is 10-4"
+   ],
+   "caption": "Lehigh men's basketball hosts Boston University at Stabler Arena on Saturday, January 2, at 2 p.m. The teams last met in the Patriot League Championship game last season, when Lehigh won 74-60 at home. The Mountain Hawks are 6-8 and looking for their first league win after losing their opener to American. Boston University arrives at 10-4, with a win over Loyola in its first league game. The game will also air on ESPN+ and Fox Sports Radio, 94.7 FM and 1230 AM.",
+   "photo_ids": [
+    "stabler-arena"
+   ],
+   "priority": 5,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2027/1/1/mens-basketball-lehigh-hosts-boston-u-saturday-in-patriot-league-championship-rematch",
+   "expires": "2027-01-02T14:00:00-05:00"
+  },
   {
    "category": "Sports",
    "headline": "Two Lehigh football players named All-Americans",
