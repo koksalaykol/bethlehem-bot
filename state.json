@@ -49,25 +49,6 @@
  "queue": [
   {
    "category": "Sports",
-   "headline": "Lehigh women beat American 68-38 in league opener",
-   "points": [
-    "Leia Edwards led all scorers with 20 points",
-    "Lehigh was ahead 37-12 at halftime",
-    "The Mountain Hawks are now 6-6 overall and 1-0 in the league"
-   ],
-   "caption": "Lehigh women's basketball began Patriot League play with a 68-38 home win over American University at Stabler Arena on Wednesday, December 30. The Mountain Hawks built a 25-point lead by halftime and forced 25 turnovers over the course of the game. Sophomore Leia Edwards scored 20 points, while senior Gracyn Lovette had a season-high 12 and first-year Olivia Johnston added 11. Lehigh now has a 6-6 record overall. Its next game is at Boston University on Saturday, January 2, at 2 p.m.",
-   "photo_ids": [
-    "stabler-arena",
-    "linderman-library",
-    "taylor-college"
-   ],
-   "priority": 4,
-   "source": "Lehigh Athletics",
-   "url": "https://lehighsports.com/news/2026/12/30/womens-basketball-lehigh-opens-patriot-league-play-with-68-38-win-over-american-at-stabler",
-   "expires": "2027-01-02T02:29:03.899959-05:00"
-  },
-  {
-   "category": "Sports",
    "headline": "Two Lehigh football players named All-Americans",
    "points": [
     "Luke Yoder and Aidan Palmer made the AFCA first team",
@@ -642,6 +623,32 @@
    "time": "2027-01-01T12:13:26.543751-05:00",
    "status": "published",
    "ig_id": "18666051616021230"
+  },
+  {
+   "category": "Sports",
+   "headline": "Lehigh women beat American 68-38 in league opener",
+   "points": [
+    "Leia Edwards led all scorers with 20 points",
+    "Lehigh was ahead 37-12 at halftime",
+    "The Mountain Hawks are now 6-6 overall and 1-0 in the league"
+   ],
+   "caption": "Lehigh women's basketball began Patriot League play with a 68-38 home win over American University at Stabler Arena on Wednesday, December 30. The Mountain Hawks built a 25-point lead by halftime and forced 25 turnovers over the course of the game. Sophomore Leia Edwards scored 20 points, while senior Gracyn Lovette had a season-high 12 and first-year Olivia Johnston added 11. Lehigh now has a 6-6 record overall. Its next game is at Boston University on Saturday, January 2, at 2 p.m.",
+   "photo_ids": [
+    "stabler-arena",
+    "linderman-library",
+    "taylor-college"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/30/womens-basketball-lehigh-opens-patriot-league-play-with-68-38-win-over-american-at-stabler",
+   "expires": "2027-01-02T02:29:03.899959-05:00",
+   "media": "posts/20270101-1307-lehigh-women-beat-american-68-38-in-league-opener.jpg",
+   "photo_id": "taylor-college",
+   "photo": {
+    "credit": "File photo: Peter L. Moore, Public domain, cropped, text added. https://commons.wikimedia.org/wiki/File:Taylor_College_1.jpg"
+   },
+   "time": "2027-01-01T13:07:13.304555-05:00",
+   "status": "ready"
   }
  ]
 }
