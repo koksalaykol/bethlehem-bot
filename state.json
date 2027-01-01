@@ -49,25 +49,6 @@
  "queue": [
   {
    "category": "Sports",
-   "headline": "Lehigh men lose league opener to American, 78-68",
-   "points": [
-    "Lehigh led 33-30 at halftime before American pulled ahead",
-    "Chris Tshibola scored a career-high 21 points for Lehigh",
-    "Next home game: January 2, 2 p.m., vs. Boston University"
-   ],
-   "caption": "Lehigh men's basketball lost its Patriot League opener 78-68 to American University at Stabler Arena on Wednesday, December 30. The Mountain Hawks were ahead by three at halftime, but a long American run in the second half decided the game. Sophomore Chris Tshibola led Lehigh with 21 points, the most of his career, and Hank Alvey added 13 points and eight rebounds. Lehigh is now 6-8 overall. The team hosts Boston University at Stabler Arena on Saturday, January 2, at 2 p.m.",
-   "photo_ids": [
-    "stabler-arena",
-    "taylor-college",
-    "drown-hall"
-   ],
-   "priority": 4,
-   "source": "Lehigh Athletics",
-   "url": "https://lehighsports.com/news/2026/12/30/mens-basketball-lehigh-drops-patriot-league-opener-to-american-78-68",
-   "expires": "2027-01-02T02:29:03.899959-05:00"
-  },
-  {
-   "category": "Sports",
    "headline": "Lehigh women beat American 68-38 in league opener",
    "points": [
     "Leia Edwards led all scorers with 20 points",
@@ -634,6 +615,32 @@
    "time": "2027-01-01T10:33:19.492078-05:00",
    "status": "published",
    "ig_id": "18104854592423109"
+  },
+  {
+   "category": "Sports",
+   "headline": "Lehigh men lose league opener to American, 78-68",
+   "points": [
+    "Lehigh led 33-30 at halftime before American pulled ahead",
+    "Chris Tshibola scored a career-high 21 points for Lehigh",
+    "Next home game: January 2, 2 p.m., vs. Boston University"
+   ],
+   "caption": "Lehigh men's basketball lost its Patriot League opener 78-68 to American University at Stabler Arena on Wednesday, December 30. The Mountain Hawks were ahead by three at halftime, but a long American run in the second half decided the game. Sophomore Chris Tshibola led Lehigh with 21 points, the most of his career, and Hank Alvey added 13 points and eight rebounds. Lehigh is now 6-8 overall. The team hosts Boston University at Stabler Arena on Saturday, January 2, at 2 p.m.",
+   "photo_ids": [
+    "stabler-arena",
+    "taylor-college",
+    "drown-hall"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/30/mens-basketball-lehigh-drops-patriot-league-opener-to-american-78-68",
+   "expires": "2027-01-02T02:29:03.899959-05:00",
+   "media": "posts/20270101-1213-lehigh-men-lose-league-opener-to-american-78-68.jpg",
+   "photo_id": "stabler-arena",
+   "photo": {
+    "credit": "File photo: Gregory Koch, CC BY-SA 4.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Stabler_Arena_Exterior.jpg This graphic is shared under the same license."
+   },
+   "time": "2027-01-01T12:13:26.543751-05:00",
+   "status": "ready"
   }
  ]
 }
