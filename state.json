@@ -47,25 +47,6 @@
  },
  "queue": [
   {
-   "category": "Events",
-   "headline": "Bethlehem Steel walking tour runs on New Year's Day",
-   "points": [
-    "Friday, January 1, at 1 PM; price $20",
-    "Starts at ArtsQuest Visitor Center, 711 East First Street",
-    "Also offered Saturdays, Sundays and Mondays at 1 PM"
-   ],
-   "caption": "A walking tour about the rise and fall of Bethlehem Steel is scheduled for New Year's Day, Friday, January 1, at 1 PM. It starts at the ArtsQuest Visitor Center, 711 East First Street, and costs $20. Participants explore the former blast furnaces at SteelStacks and learn about nearly 100 years of company history, from wartime production to steel for the Golden Gate Bridge. The tour is also offered at 1 PM on Saturdays, Sundays and Mondays.",
-   "photo_ids": [
-    "blast-furnaces",
-    "furnace-pipes",
-    "steelstacks"
-   ],
-   "priority": 4,
-   "source": "City of Bethlehem events calendar",
-   "url": "https://www.bethlehempa.org/event/the-rise-fall-of-bethlehem-steel-walking-tour-249/",
-   "expires": "2027-01-01T13:00:00-05:00"
-  },
-  {
    "category": "Sports",
    "headline": "Lehigh first-year Dean Bechtold wins Midlands title",
    "points": [
@@ -582,6 +563,32 @@
    "time": "2026-12-31T19:26:34.319875-05:00",
    "status": "published",
    "ig_id": "18004401752824903"
+  },
+  {
+   "category": "Events",
+   "headline": "Bethlehem Steel walking tour runs on New Year's Day",
+   "points": [
+    "Friday, January 1, at 1 PM; price $20",
+    "Starts at ArtsQuest Visitor Center, 711 East First Street",
+    "Also offered Saturdays, Sundays and Mondays at 1 PM"
+   ],
+   "caption": "A walking tour about the rise and fall of Bethlehem Steel is scheduled for New Year's Day, Friday, January 1, at 1 PM. It starts at the ArtsQuest Visitor Center, 711 East First Street, and costs $20. Participants explore the former blast furnaces at SteelStacks and learn about nearly 100 years of company history, from wartime production to steel for the Golden Gate Bridge. The tour is also offered at 1 PM on Saturdays, Sundays and Mondays.",
+   "photo_ids": [
+    "blast-furnaces",
+    "furnace-pipes",
+    "steelstacks"
+   ],
+   "priority": 4,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/the-rise-fall-of-bethlehem-steel-walking-tour-249/",
+   "expires": "2027-01-01T13:00:00-05:00",
+   "media": "posts/20261231-2117-bethlehem-steel-walking-tour-runs-on-new-year-s-da.jpg",
+   "photo_id": "furnace-pipes",
+   "photo": {
+    "credit": "File photo: Patrick J. Lynch, CC BY 4.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Blast-Furnace-Row-IMG_0507_Patrick_J._Lynch_CC-BY.jpg"
+   },
+   "time": "2026-12-31T21:17:35.199137-05:00",
+   "status": "ready"
   }
  ]
 }
