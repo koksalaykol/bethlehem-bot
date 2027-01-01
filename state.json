@@ -48,21 +48,6 @@
  "queue": [
   {
    "category": "Events",
-   "headline": "Free First Day Hike at Jacobsburg on January 1",
-   "points": [
-    "Friday, January 1, at 10 a.m. at Jacobsburg State Park",
-    "Three-mile interpretive hike in Northampton County",
-    "Dress in layers and check conditions before heading out"
-   ],
-   "caption": "Jacobsburg State Park in Northampton County will host a free First Day Hike on Friday, January 1, at 10 a.m. The three-mile interpretive walk is on a list of New Year's hikes compiled by the Delaware & Lehigh National Heritage Corridor, which also includes outings in Bucks County. For winter trips, the organization advises checking the weather and road conditions, dressing in layers, slowing down on snow or ice, and carrying a light, food and water.",
-   "photo_ids": [],
-   "priority": 4,
-   "source": "Delaware & Lehigh National Heritage Corridor",
-   "url": "https://delawareandlehigh.org/blog/dirt-on-the-trail-winter-2026/",
-   "expires": "2027-01-01T10:00:00-05:00"
-  },
-  {
-   "category": "Events",
    "headline": "Bethlehem Steel walking tour runs on New Year's Day",
    "points": [
     "Friday, January 1, at 1 PM; price $20",
@@ -576,6 +561,26 @@
    "time": "2026-12-31T18:36:25.739348-05:00",
    "status": "published",
    "ig_id": "18131363371931996"
+  },
+  {
+   "category": "Events",
+   "headline": "Free First Day Hike at Jacobsburg on January 1",
+   "points": [
+    "Friday, January 1, at 10 a.m. at Jacobsburg State Park",
+    "Three-mile interpretive hike in Northampton County",
+    "Dress in layers and check conditions before heading out"
+   ],
+   "caption": "Jacobsburg State Park in Northampton County will host a free First Day Hike on Friday, January 1, at 10 a.m. The three-mile interpretive walk is on a list of New Year's hikes compiled by the Delaware & Lehigh National Heritage Corridor, which also includes outings in Bucks County. For winter trips, the organization advises checking the weather and road conditions, dressing in layers, slowing down on snow or ice, and carrying a light, food and water.",
+   "photo_ids": [],
+   "priority": 4,
+   "source": "Delaware & Lehigh National Heritage Corridor",
+   "url": "https://delawareandlehigh.org/blog/dirt-on-the-trail-winter-2026/",
+   "expires": "2027-01-01T10:00:00-05:00",
+   "media": "posts/20261231-1926-free-first-day-hike-at-jacobsburg-on-january-1.jpg",
+   "photo_id": null,
+   "photo": null,
+   "time": "2026-12-31T19:26:34.319875-05:00",
+   "status": "ready"
   }
  ]
 }
