@@ -49,25 +49,6 @@
  "queue": [
   {
    "category": "Sports",
-   "headline": "Lehigh women wrestlers take third at Midlands",
-   "points": [
-    "Alex Alli won the 160-pound title with a 5-0 record",
-    "Lehigh scored 101.5 points to finish third as a team",
-    "Next home dual: January 2, 4 p.m., Grace Hall, vs. King University"
-   ],
-   "caption": "Lehigh women's wrestling placed third as a team at the Ken Kraft Midlands Championships in Evanston, Illinois, on Wednesday, December 30. Alex Alli won all five of her bouts to take the 160-pound title and also received the tournament's Sportsmanship Award. Teammates Aubre Krazer and Zorina Johnson both reached the 131-pound final, which was not contested. The team is back in Bethlehem on January 2 to face King University of Tennessee at 4 p.m. in Leeman-Turner Arena at Grace Hall.",
-   "photo_ids": [
-    "drown-hall",
-    "taylor-college",
-    "linderman-library"
-   ],
-   "priority": 4,
-   "source": "Lehigh Athletics",
-   "url": "https://lehighsports.com/news/2026/12/30/womens-wrestling-mountain-hawks-place-third-at-midlands-championships-and-alli-claims-title",
-   "expires": "2027-01-02T02:29:03.899959-05:00"
-  },
-  {
-   "category": "Sports",
    "headline": "Lehigh men lose league opener to American, 78-68",
    "points": [
     "Lehigh led 33-30 at halftime before American pulled ahead",
@@ -626,6 +607,32 @@
    "time": "2027-01-01T09:43:14.762175-05:00",
    "status": "published",
    "ig_id": "18117413840247966"
+  },
+  {
+   "category": "Sports",
+   "headline": "Lehigh women wrestlers take third at Midlands",
+   "points": [
+    "Alex Alli won the 160-pound title with a 5-0 record",
+    "Lehigh scored 101.5 points to finish third as a team",
+    "Next home dual: January 2, 4 p.m., Grace Hall, vs. King University"
+   ],
+   "caption": "Lehigh women's wrestling placed third as a team at the Ken Kraft Midlands Championships in Evanston, Illinois, on Wednesday, December 30. Alex Alli won all five of her bouts to take the 160-pound title and also received the tournament's Sportsmanship Award. Teammates Aubre Krazer and Zorina Johnson both reached the 131-pound final, which was not contested. The team is back in Bethlehem on January 2 to face King University of Tennessee at 4 p.m. in Leeman-Turner Arena at Grace Hall.",
+   "photo_ids": [
+    "drown-hall",
+    "taylor-college",
+    "linderman-library"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/30/womens-wrestling-mountain-hawks-place-third-at-midlands-championships-and-alli-claims-title",
+   "expires": "2027-01-02T02:29:03.899959-05:00",
+   "media": "posts/20270101-1033-lehigh-women-wrestlers-take-third-at-midlands.mp4",
+   "photo_id": "drown-hall",
+   "photo": {
+    "credit": "File photo: Peter L Moore, CC BY-SA 3.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Drown_Hall.jpg This graphic is shared under the same license."
+   },
+   "time": "2027-01-01T10:33:19.492078-05:00",
+   "status": "ready"
   }
  ]
 }
