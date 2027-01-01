@@ -50,21 +50,6 @@
  },
  "queue": [
   {
-   "category": "Community",
-   "headline": "Rose Garden Farmers Market set for January 2",
-   "points": [
-    "Saturday, January 2, at 9 a.m.",
-    "Held in the historic Bethlehem Rose Garden",
-    "Produce, baked goods, meat, coffee, flowers and dog treats"
-   ],
-   "caption": "The Bethlehem Rose Garden Farmers Market is listed for Saturday, January 2, starting at 9 a.m. Now in its 10th year, the market brings local farmers, artisans and service providers together in the historic Rose Garden. Shoppers can look for fresh produce, bread and baked goods, prepared foods, meat, coffee, tea, cut flowers and dog treats. The park has paved paths, picnic tables and parking.",
-   "photo_ids": [],
-   "priority": 4,
-   "source": "City of Bethlehem events calendar",
-   "url": "https://www.bethlehempa.org/event/bethlehem-rose-garden-farmers-market-3/2027-01-02/",
-   "expires": "2027-01-02T09:00:00-05:00"
-  },
-  {
    "category": "Arts",
    "headline": "Bethlehem songwriter Dina Hall plays ArtsQuest January 2",
    "points": [
@@ -683,6 +668,26 @@
    "time": "2027-01-01T16:27:02.278097-05:00",
    "status": "published",
    "ig_id": "18450842068176974"
+  },
+  {
+   "category": "Community",
+   "headline": "Rose Garden Farmers Market set for January 2",
+   "points": [
+    "Saturday, January 2, at 9 a.m.",
+    "Held in the historic Bethlehem Rose Garden",
+    "Produce, baked goods, meat, coffee, flowers and dog treats"
+   ],
+   "caption": "The Bethlehem Rose Garden Farmers Market is listed for Saturday, January 2, starting at 9 a.m. Now in its 10th year, the market brings local farmers, artisans and service providers together in the historic Rose Garden. Shoppers can look for fresh produce, bread and baked goods, prepared foods, meat, coffee, tea, cut flowers and dog treats. The park has paved paths, picnic tables and parking.",
+   "photo_ids": [],
+   "priority": 4,
+   "source": "City of Bethlehem events calendar",
+   "url": "https://www.bethlehempa.org/event/bethlehem-rose-garden-farmers-market-3/2027-01-02/",
+   "expires": "2027-01-02T09:00:00-05:00",
+   "media": "posts/20270101-1838-rose-garden-farmers-market-set-for-january-2.jpg",
+   "photo_id": null,
+   "photo": null,
+   "time": "2027-01-01T18:38:05.777741-05:00",
+   "status": "ready"
   }
  ]
 }
