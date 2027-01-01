@@ -48,25 +48,6 @@
  },
  "queue": [
   {
-   "category": "Weather",
-   "headline": "Sunny New Year's Day near 44, rain or snow possible late",
-   "points": [
-    "Friday, January 1: sunny, with a high near 44",
-    "Friday night: mostly cloudy, with a low around 31",
-    "40% chance of rain after 3 a.m. Saturday, then rain and snow"
-   ],
-   "caption": "Bethlehem can expect sunshine and a high near 44 degrees on Friday, January 1, according to the National Weather Service. Clouds increase Friday night, with a low around 31. There is a 40 percent chance of precipitation, starting as possible rain between 3 and 5 a.m. on Saturday, January 2, followed by a possible mix of rain and snow. Any new rainfall is expected to total less than a tenth of an inch.",
-   "photo_ids": [
-    "blast-furnaces",
-    "lehigh-river",
-    "hill-to-hill-bridge"
-   ],
-   "priority": 50,
-   "source": "National Weather Service",
-   "url": "https://www.weather.gov/phi/",
-   "expires": "2027-01-01T13:00:35.572986-05:00"
-  },
-  {
    "category": "Sports",
    "headline": "Lehigh first-year Dean Bechtold wins Midlands title",
    "points": [
@@ -610,6 +591,32 @@
    "time": "2026-12-31T21:17:35.199137-05:00",
    "status": "published",
    "ig_id": "17963394774314214"
+  },
+  {
+   "category": "Weather",
+   "headline": "Sunny New Year's Day near 44, rain or snow possible late",
+   "points": [
+    "Friday, January 1: sunny, with a high near 44",
+    "Friday night: mostly cloudy, with a low around 31",
+    "40% chance of rain after 3 a.m. Saturday, then rain and snow"
+   ],
+   "caption": "Bethlehem can expect sunshine and a high near 44 degrees on Friday, January 1, according to the National Weather Service. Clouds increase Friday night, with a low around 31. There is a 40 percent chance of precipitation, starting as possible rain between 3 and 5 a.m. on Saturday, January 2, followed by a possible mix of rain and snow. Any new rainfall is expected to total less than a tenth of an inch.",
+   "photo_ids": [
+    "blast-furnaces",
+    "lehigh-river",
+    "hill-to-hill-bridge"
+   ],
+   "priority": 50,
+   "source": "National Weather Service",
+   "url": "https://www.weather.gov/phi/",
+   "expires": "2027-01-01T13:00:35.572986-05:00",
+   "media": "posts/20270101-0713-sunny-new-year-s-day-near-44-rain-or-snow-possible.mp4",
+   "photo_id": "lehigh-river",
+   "photo": {
+    "credit": "File photo: Shuvaev, CC BY-SA 3.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Lehigh_River_in_South_Bethlehem,_PA.JPG This graphic is shared under the same license."
+   },
+   "time": "2027-01-01T07:13:35.933064-05:00",
+   "status": "ready"
   }
  ]
 }
