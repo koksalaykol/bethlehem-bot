@@ -50,25 +50,6 @@
  },
  "queue": [
   {
-   "category": "Sports",
-   "headline": "Two Lehigh football players named All-Americans",
-   "points": [
-    "Luke Yoder and Aidan Palmer made the AFCA first team",
-    "Yoder ran for a school-record 1,910 yards in 2026",
-    "Palmer is the Patriot League's first Offensive Lineman of the Year"
-   ],
-   "caption": "Lehigh running back Luke Yoder and offensive lineman Aidan Palmer have been named first-team All-Americans by the American Football Coaches Association, which announced the honors on Tuesday, December 29. Yoder, a senior, led Division I with 1,910 rushing yards this season and holds Lehigh's career records for rushing yards and rushing touchdowns. Palmer, in his fifth year, played left guard and earns first-team recognition for the first time. Lehigh finished the season 11-3 and won its ninth Lambert Cup.",
-   "photo_ids": [
-    "taylor-college",
-    "linderman-library",
-    "drown-hall"
-   ],
-   "priority": 4,
-   "source": "Lehigh Athletics",
-   "url": "https://lehighsports.com/news/2026/12/29/football-palmer-yoder-named-first-team-all-americans-by-afca",
-   "expires": "2027-01-02T02:29:03.899959-05:00"
-  },
-  {
    "category": "Community",
    "headline": "Rose Garden Farmers Market set for January 2",
    "points": [
@@ -675,6 +656,32 @@
    "time": "2027-01-01T15:36:57.957914-05:00",
    "status": "published",
    "ig_id": "18124972811101733"
+  },
+  {
+   "category": "Sports",
+   "headline": "Two Lehigh football players named All-Americans",
+   "points": [
+    "Luke Yoder and Aidan Palmer made the AFCA first team",
+    "Yoder ran for a school-record 1,910 yards in 2026",
+    "Palmer is the Patriot League's first Offensive Lineman of the Year"
+   ],
+   "caption": "Lehigh running back Luke Yoder and offensive lineman Aidan Palmer have been named first-team All-Americans by the American Football Coaches Association, which announced the honors on Tuesday, December 29. Yoder, a senior, led Division I with 1,910 rushing yards this season and holds Lehigh's career records for rushing yards and rushing touchdowns. Palmer, in his fifth year, played left guard and earns first-team recognition for the first time. Lehigh finished the season 11-3 and won its ninth Lambert Cup.",
+   "photo_ids": [
+    "taylor-college",
+    "linderman-library",
+    "drown-hall"
+   ],
+   "priority": 4,
+   "source": "Lehigh Athletics",
+   "url": "https://lehighsports.com/news/2026/12/29/football-palmer-yoder-named-first-team-all-americans-by-afca",
+   "expires": "2027-01-02T02:29:03.899959-05:00",
+   "media": "posts/20270101-1627-two-lehigh-football-players-named-all-americans.jpg",
+   "photo_id": "linderman-library",
+   "photo": {
+    "credit": "File photo: Joseph Giansante '76, CC BY-SA 3.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Lehigh_Linderman_Library.jpg This graphic is shared under the same license."
+   },
+   "time": "2027-01-01T16:27:02.278097-05:00",
+   "status": "ready"
   }
  ]
 }
