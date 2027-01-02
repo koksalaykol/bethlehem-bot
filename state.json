@@ -50,25 +50,6 @@
  },
  "queue": [
   {
-   "category": "Arts",
-   "headline": "Bethlehem songwriter Dina Hall plays ArtsQuest January 2",
-   "points": [
-    "Saturday, January 2, at 7 p.m.; times may change",
-    "Williams Brew Stage, ArtsQuest Center, 101 Founders Way",
-    "Her Americana mixes folk, rock, blues and alt-country"
-   ],
-   "caption": "Singer-songwriter Dina Hall, who has her roots in Bethlehem, performs on Saturday, January 2, at the ArtsQuest Center. The show is set for 7 p.m. on the Williams Brew Stage, 101 Founders Way, though times may change. Hall's Americana sound draws on folk, rock, blues and alt-country. Over a career spanning decades, she has played listening rooms, theaters and festivals in Pennsylvania, New Jersey and Delaware, and has opened for artists including Joan Osborne, KT Tunstall and Marcia Ball.",
-   "photo_ids": [
-    "steelstacks-night",
-    "steelstacks",
-    "blast-furnaces"
-   ],
-   "priority": 4,
-   "source": "ArtsQuest / SteelStacks",
-   "url": "https://www.artsquest.org/event/dina-hall-2/",
-   "expires": "2027-01-02T19:00:00-05:00"
-  },
-  {
    "category": "Events",
    "headline": "David Bowie tribute comes to Musikfest Café January 2",
    "points": [
@@ -689,6 +670,32 @@
    "time": "2027-01-01T18:38:05.777741-05:00",
    "status": "published",
    "ig_id": "17916783450670240"
+  },
+  {
+   "category": "Arts",
+   "headline": "Bethlehem songwriter Dina Hall plays ArtsQuest January 2",
+   "points": [
+    "Saturday, January 2, at 7 p.m.; times may change",
+    "Williams Brew Stage, ArtsQuest Center, 101 Founders Way",
+    "Her Americana mixes folk, rock, blues and alt-country"
+   ],
+   "caption": "Singer-songwriter Dina Hall, who has her roots in Bethlehem, performs on Saturday, January 2, at the ArtsQuest Center. The show is set for 7 p.m. on the Williams Brew Stage, 101 Founders Way, though times may change. Hall's Americana sound draws on folk, rock, blues and alt-country. Over a career spanning decades, she has played listening rooms, theaters and festivals in Pennsylvania, New Jersey and Delaware, and has opened for artists including Joan Osborne, KT Tunstall and Marcia Ball.",
+   "photo_ids": [
+    "steelstacks-night",
+    "steelstacks",
+    "blast-furnaces"
+   ],
+   "priority": 4,
+   "source": "ArtsQuest / SteelStacks",
+   "url": "https://www.artsquest.org/event/dina-hall-2/",
+   "expires": "2027-01-02T19:00:00-05:00",
+   "media": "posts/20270101-1928-bethlehem-songwriter-dina-hall-plays-artsquest-jan.jpg",
+   "photo_id": "steelstacks",
+   "photo": {
+    "credit": "File photo: Acroterion, CC BY-SA 4.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Bethlehem_blast_furnaces_PA1.jpg This graphic is shared under the same license."
+   },
+   "time": "2027-01-01T19:28:09.317506-05:00",
+   "status": "ready"
   }
  ]
 }
