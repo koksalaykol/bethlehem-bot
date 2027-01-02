@@ -50,25 +50,6 @@
  },
  "queue": [
   {
-   "category": "Events",
-   "headline": "David Bowie tribute comes to Musikfest Café January 2",
-   "points": [
-    "Saturday, January 2, 7:30 PM; doors and dinner at 6 PM",
-    "Philadelphia-based band haZy cosmic jive performs",
-    "Tickets range from $24.90 to $33.20"
-   ],
-   "caption": "A David Bowie tribute concert is coming to the Musikfest Café, 101 Founders Way, on Saturday, January 2, 2027. Philadelphia-based haZy cosmic jive, led by Zeek Mitchell, will mark Bowie's birthday month with Ziggy-era songs from the 1970s and lesser-known tracks. Doors open for dinner at 6 PM and the show begins at 7:30 PM. Tickets run from $24.90 to $33.20, with a $10 food and beverage minimum for reserved seats. Times may change.",
-   "photo_ids": [
-    "steelstacks-night",
-    "steelstacks",
-    "blast-furnaces"
-   ],
-   "priority": 4,
-   "source": "ArtsQuest / SteelStacks",
-   "url": "https://www.artsquest.org/event/bethlehem-bowie-birthday-bash-with-hazy-cosmic-jive/",
-   "expires": "2027-01-02T19:30:00-05:00"
-  },
-  {
    "category": "Community",
    "headline": "St. Joseph society bingo moves to new site January 3",
    "points": [
@@ -697,6 +678,32 @@
    "time": "2027-01-01T19:28:09.317506-05:00",
    "status": "published",
    "ig_id": "18514579771099871"
+  },
+  {
+   "category": "Events",
+   "headline": "David Bowie tribute comes to Musikfest Café January 2",
+   "points": [
+    "Saturday, January 2, 7:30 PM; doors and dinner at 6 PM",
+    "Philadelphia-based band haZy cosmic jive performs",
+    "Tickets range from $24.90 to $33.20"
+   ],
+   "caption": "A David Bowie tribute concert is coming to the Musikfest Café, 101 Founders Way, on Saturday, January 2, 2027. Philadelphia-based haZy cosmic jive, led by Zeek Mitchell, will mark Bowie's birthday month with Ziggy-era songs from the 1970s and lesser-known tracks. Doors open for dinner at 6 PM and the show begins at 7:30 PM. Tickets run from $24.90 to $33.20, with a $10 food and beverage minimum for reserved seats. Times may change.",
+   "photo_ids": [
+    "steelstacks-night",
+    "steelstacks",
+    "blast-furnaces"
+   ],
+   "priority": 4,
+   "source": "ArtsQuest / SteelStacks",
+   "url": "https://www.artsquest.org/event/bethlehem-bowie-birthday-bash-with-hazy-cosmic-jive/",
+   "expires": "2027-01-02T19:30:00-05:00",
+   "media": "posts/20270101-2108-david-bowie-tribute-comes-to-musikfest-cafe-januar.jpg",
+   "photo_id": "steelstacks-night",
+   "photo": {
+    "credit": "File photo: Jack, CC BY-SA 2.0, cropped, text added. https://commons.wikimedia.org/wiki/File:Steel_Stacks,_Bethlehem_Pa._(6530770725).jpg This graphic is shared under the same license."
+   },
+   "time": "2027-01-01T21:08:26.366066-05:00",
+   "status": "ready"
   }
  ]
 }
