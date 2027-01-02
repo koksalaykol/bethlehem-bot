@@ -46,9 +46,29 @@
   "event:Horse-Drawn Christmas Carriage Rides though Historic Downtown Bethlhehem:2027-01": "2026-12-31T15:05:34.790422-05:00",
   "forecast:2027-01-01": "2027-01-01T00:37:35.572986-05:00",
   "https://lehighsports.com/news/2027/1/1/mens-basketball-lehigh-hosts-boston-u-saturday-in-patriot-league-championship-rematch": "2027-01-01T13:57:09.289406-05:00",
-  "https://lehighsports.com/news/2027/1/1/womens-basketball-lehigh-heads-to-boston-to-take-on-boston-university-in-second-patriot-league-contest": "2027-01-01T13:57:09.289406-05:00"
+  "https://lehighsports.com/news/2027/1/1/womens-basketball-lehigh-heads-to-boston-to-take-on-boston-university-in-second-patriot-league-contest": "2027-01-01T13:57:09.289406-05:00",
+  "forecast:2027-01-02": "2027-01-02T00:28:35.029318-05:00",
+  "event:Thrusday Night Happy Hour @FHV:2027-01": "2027-01-02T00:28:35.029318-05:00"
  },
  "queue": [
+  {
+   "category": "Weather",
+   "headline": "Light snow likely Saturday morning, then a high near 42",
+   "points": [
+    "Snow after 2 a.m. Saturday, January 2, and likely until noon",
+    "Less than an inch possible overnight, and again during the day",
+    "High near 42, then mostly clear Saturday night with a low around 23"
+   ],
+   "caption": "Snow is expected in Bethlehem after 2 a.m. on Saturday, January 2, and is likely to continue at times until noon. The National Weather Service says less than an inch is possible overnight, with less than an inch of new snow also possible during the day. A slight chance of rain and snow remains until 1 p.m. Saturday turns partly sunny with a high near 42. Saturday night will be mostly clear and colder, with a low around 23.",
+   "photo_ids": [
+    "winter-street",
+    "moravian-church-winter"
+   ],
+   "priority": 50,
+   "source": "National Weather Service",
+   "url": "https://www.weather.gov/phi/",
+   "expires": "2027-01-02T13:00:35.029318-05:00"
+  },
   {
    "category": "Community",
    "headline": "St. Joseph society bingo moves to new site January 3",
